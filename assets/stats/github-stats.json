@@ -1,12 +1,12 @@
 {
   "user": "zaidmoen",
-  "updated_at": "2026-11-29T14:24:29Z",
+  "updated_at": "2026-11-30T17:09:10Z",
   "scope": "Public data only; repository metrics exclude forks.",
-  "original_repositories": 42,
+  "original_repositories": 43,
   "stars": 49,
   "followers": 26,
-  "public_commits": 1008,
-  "commits_last_12_months": 905,
+  "public_commits": 1026,
+  "commits_last_12_months": 923,
   "languages": [
     {
       "name": "Python",
@@ -38,6 +38,10 @@
     },
     {
       "name": "C#",
+      "repositories": 1
+    },
+    {
+      "name": "CSS",
       "repositories": 1
     },
     {
@@ -93,7 +97,7 @@
     },
     {
       "month": "2026-11",
-      "count": 163
+      "count": 181
     }
   ],
   "sources": [
@@ -103,10 +107,6 @@
     "https://api.github.com/repos/zaidmoen/{repo}/commits"
   ],
   "daily_commits": [
-    {
-      "date": "2025-11-30",
-      "count": 0
-    },
     {
       "date": "2025-12-01",
       "count": 0
@@ -1561,6 +1561,10 @@
     },
     {
       "date": "2026-11-29",
+      "count": 18
+    },
+    {
+      "date": "2026-11-30",
       "count": 0
     }
   ],
@@ -1616,6 +1620,10 @@
     {
       "name": "Adaptive-Defense-Intelligence-System",
       "count": 23
+    },
+    {
+      "name": "nai-mindclash",
+      "count": 18
     },
     {
       "name": "Python-vs-Java-Multiple-Inheritance",
