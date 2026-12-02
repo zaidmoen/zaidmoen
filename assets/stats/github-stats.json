@@ -1,12 +1,12 @@
 {
   "user": "zaidmoen",
-  "updated_at": "2026-11-30T17:09:10Z",
+  "updated_at": "2026-12-02T00:01:30Z",
   "scope": "Public data only; repository metrics exclude forks.",
-  "original_repositories": 43,
+  "original_repositories": 45,
   "stars": 49,
   "followers": 26,
-  "public_commits": 1026,
-  "commits_last_12_months": 923,
+  "public_commits": 1028,
+  "commits_last_12_months": 925,
   "languages": [
     {
       "name": "Python",
@@ -22,7 +22,7 @@
     },
     {
       "name": "TypeScript",
-      "repositories": 4
+      "repositories": 5
     },
     {
       "name": "HTML",
@@ -49,12 +49,8 @@
       "repositories": 1
     }
   ],
-  "repositories_without_language": 2,
+  "repositories_without_language": 3,
   "monthly_commits": [
-    {
-      "month": "2025-12",
-      "count": 0
-    },
     {
       "month": "2026-01",
       "count": 0
@@ -98,6 +94,10 @@
     {
       "month": "2026-11",
       "count": 181
+    },
+    {
+      "month": "2026-12",
+      "count": 2
     }
   ],
   "sources": [
@@ -107,14 +107,6 @@
     "https://api.github.com/repos/zaidmoen/{repo}/commits"
   ],
   "daily_commits": [
-    {
-      "date": "2025-12-01",
-      "count": 0
-    },
-    {
-      "date": "2025-12-02",
-      "count": 0
-    },
     {
       "date": "2025-12-03",
       "count": 0
@@ -1566,6 +1558,14 @@
     {
       "date": "2026-11-30",
       "count": 0
+    },
+    {
+      "date": "2026-12-01",
+      "count": 2
+    },
+    {
+      "date": "2026-12-02",
+      "count": 0
     }
   ],
   "active_repositories": [
@@ -1711,6 +1711,10 @@
     },
     {
       "name": "pawn_zombie_escape",
+      "count": 2
+    },
+    {
+      "name": "reconnect-digital-wellbeing",
       "count": 2
     },
     {
