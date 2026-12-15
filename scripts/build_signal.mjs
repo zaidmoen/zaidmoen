@@ -62,46 +62,72 @@ ${art}
   writeFileSync(`${dir}/${id}-still.svg`,still);
 }
 
-// A single continuous folded Z, with parallel tracks on the upper face.
+// One bent strip. The two returns sit behind the diagonal face.
 function monogram() {
-  const face = 'M-112 -129 H130 V-76 L-47 68 H130 V125 H-130 V72 L47 -72 H-112 Z';
-  const lanes = repeat(7,i=>{
-    const j=i-3;
-    const d=`M-112 ${-100+j*7} H${120-j*2} L${-122-j*2} ${97+j*7} H130`;
-    return line(d,'#0a1a40',2,'opacity=".5"') + (i%2===0 ? pulse(d,'#f4ffff',5.6,0.25+i*.23,4) : '');
-  });
-  return `<g transform="skewX(-9)">
-${repeat(12,i=>`<path transform="translate(${(i-12)*2} ${(12-i)*3})" d="${face}" fill="#0e1a34" stroke="url(#ink)" stroke-width="1.2" stroke-opacity="${i%4===0?.95:.48}"/>`)}
-<path d="${face}" fill="url(#ink)" stroke="#c7e7ff" stroke-width="1.8"/>
-${lanes}
+  const cap = 'M-123 -62 L-94 -101 Q-89 -108 -78 -108 H98 Q120 -108 120 -89 L78 -50 H-117 Q-131 -50 -123 -62 Z';
+  const fold = 'M98 -108 Q119 -108 120 -90 Q122 -78 108 -65 L-67 91 Q-85 108 -98 108 Q-119 108 -120 90 Q-122 78 -108 65 L67 -91 Q85 -108 98 -108 Z';
+  const rim = 'M-91 -104 Q-87 -108 -78 -108 H98 Q119 -108 120 -90 Q122 -78 108 -65 L-67 91 Q-85 108 -98 108';
+  return `<defs>
+<linearGradient id="top" x1="0" x2="1" y2=".3">
+ <stop stop-color="#dedfff"/><stop offset=".25" stop-color="#a89dff"/><stop offset=".6" stop-color="#6564dd"/><stop offset=".86" stop-color="#242d82"/>
+</linearGradient>
+<linearGradient id="base" x1="0" x2="1" y2=".4">
+ <stop stop-color="#b3fff5"/><stop offset=".29" stop-color="#52dfd4"/><stop offset=".62" stop-color="#138caa"/><stop offset=".9" stop-color="#183869"/>
+</linearGradient>
+<linearGradient id="bend" x1=".14" y1="1" x2=".84" y2="0">
+ <stop stop-color="#78f6ee"/><stop offset=".18" stop-color="#4ed9e9"/><stop offset=".46" stop-color="#5393f9"/><stop offset=".74" stop-color="#9c9bff"/><stop offset=".94" stop-color="#cbd4ff"/><stop offset="1" stop-color="#eceaff"/>
+</linearGradient>
+<linearGradient id="specular" x1="0" y1="0" x2="1" y2="1">
+ <stop stop-color="#ffffff" stop-opacity="0"/><stop offset=".43" stop-color="#d9ffff" stop-opacity=".05"/>
+ <stop offset=".49" stop-color="#e3faff" stop-opacity=".38"/><stop offset=".5" stop-color="#ffffff" stop-opacity=".44"/>
+ <stop offset=".502" stop-color="#2548a8" stop-opacity=".1"/><stop offset=".58" stop-color="#1b437e" stop-opacity=".17"/>
+</linearGradient>
+<clipPath id="mark"><path d="${cap}"/><path d="${fold}"/><path d="${cap}" transform="rotate(180)"/></clipPath>
+<filter id="sheen" x="-45%" y="-45%" width="190%" height="190%"><feGaussianBlur stdDeviation="18"/></filter>
+<filter id="shadow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="12"/></filter>
+</defs>
+<g transform="skewX(-6)">
+<g fill="#020716" opacity=".7" transform="translate(0 14)" filter="url(#shadow)"><path d="${cap}"/><path d="${fold}"/><path d="${cap}" transform="rotate(180)"/></g>
+<path d="${cap}" fill="url(#top)"/><path d="${cap}" transform="rotate(180)" fill="url(#base)"/>
+${line('M-119 -51 H36 M119 51 H-36','#d0f8ff',1,'opacity=".38"')}
+<path d="${fold}" fill="url(#bend)"/><path d="${fold}" fill="url(#specular)"/>
+${line('M-91 -104 Q-87 -108 -78 -108 H98 Q119 -108 120 -90 Q122 -78 108 -65 L-67 91 M91 104 Q87 108 78 108 H-98 Q-119 108 -120 90 Q-122 78 -108 65 L67 -91','#edffff',1.25,'opacity=".67"')}
+${pulse(rim,'#ffffff',6.4,1,2.5)}
+<g clip-path="url(#mark)" opacity=".58">
+<g filter="url(#sheen)">${pulse('M-145 -79 H69 Q100 -79 76 -54 L-76 77 Q-80 80 -63 80 H155','#faffff',6.4,1,60)}</g>
+</g>
 </g>`;
 }
 
 function hero(mobile) {
-  const [w,h]=mobile?[720,462]:[1120,438];
-  const ribbon = repeat(32,i=>{
-    const d=`M-430 ${60+i*6} C-225 ${60+i*8} -305 ${-215+i*7} -96 ${-166+i*5} S130 ${234-i*9} 385 ${98-i*12}`;
-    return line(d,'url(#field)',1.1,`opacity="${(.09+.24*Math.sin(Math.PI*i/31)).toFixed(2)}"`);
+  const [w,h]=mobile?[720,404]:[1120,356];
+  const [cx,cy,k]=mobile?[559,125,.81]:[882,178,1.03];
+  const x=mobile?38:64;
+  const info=mobile?351:269;
+  const role=mobile?269:191;
+  const field=repeat(26,i=>{
+    const d=`M-395 ${200+i*5} C-198 ${190-i*3} -230 ${-108-i*8} -9 ${-58-i*3} S189 ${264-i*10} 371 ${-179-i*5}`;
+    return line(d,'url(#mist)',.9,`opacity="${(.08+.28*Math.sin(Math.PI*i/26)).toFixed(2)}"`);
   });
-  const x=mobile?38:58;
-  const top=mobile?115:127;
-  const size=mobile?83:108;
-  const gap=mobile?81:103;
-  const role=mobile?288:302;
-  const bottom=mobile?398:379;
-  const command = `<clipPath id="typing"><rect class="typed" x="0" y="-36" width="260" height="50"/></clipPath>
-${line('M0 -17 L10 -8 L0 1',mint,3)}
-<g clip-path="url(#typing)">${text('@zaidmoen',25,0,mobile?30:24,mint,true)}</g>`;
+  const wordmark = mobile ?
+    heading('Zaid',x-3,103,84,345)+heading('Mayyalleh',x-3,183,84,373):
+    heading('Zaid Mayyalleh',x-4,133,83,605);
   save(mobile?'hero-mobile':'hero','Zaid Mayyalleh · Backend engineering and applied AI · Palestine',w,h,
-    `<g transform="translate(${mobile?'584 124) scale(.65':'853 206) scale(1.08'})">${ribbon}${monogram()}</g>
-${heading('Zaid',x-4,top,size,w*.46)}
-${heading('Mayyalleh',x-4,top+gap,size,mobile?378:550)}
-${text('Backend engineering & applied AI',x,role,mobile?34:31,white)}
-${line(`M${x} ${bottom-53} H${mobile?682:555}`,'#33415a',1.5)}
-<g transform="translate(${x} ${bottom})">${command}</g>
-<g transform="translate(${mobile?483:406} ${bottom-9})">
-${line('M0 11 Q-10 0 -10 -5 A10 10 0 1 1 10 -5 Q10 0 0 11 Z',lilac,2.4)}
-${dot(0,-5,2,lilac,lilac)}${text('Palestine',22,9,mobile?30:23,ice)}</g>`,true);
+    `<defs>
+<linearGradient id="mist"><stop stop-color="#8282ff" stop-opacity="0"/><stop offset=".2" stop-color="#8887ff" stop-opacity="0"/><stop offset=".42" stop-color="#899aff"/><stop offset=".76" stop-color="#61d8ff"/><stop offset="1" stop-color="#60f4d4" stop-opacity=".4"/></linearGradient>
+</defs>
+<g transform="translate(${cx} ${cy}) scale(${k})">${field}${monogram()}</g>
+${wordmark}
+${text('Backend Engineering',x,role,mobile?34:31,ice)}
+${dot(x+(mobile?346:318),role-10,2.6,mint,mint)}
+${text('Applied AI',x+(mobile?371:343),role,mobile?34:31,ice)}
+<g transform="translate(${x} ${info})">
+${line('M0 -17 L10 -8 L0 1 M17 1 H29',mint,3)}
+${text('@zaidmoen',45,0,mobile?29:23,ice,true)}
+${line(`M${mobile?235:201} -21 v24`,'#46516a',1.5)}
+<g transform="translate(${mobile?278:239} -9)">
+${line('M0 12 Q-10 0 -10 -4 A10 10 0 1 1 10 -4 Q10 0 0 12 Z',mint,2.2)}
+${dot(0,-4,2,mint,mint)}${text('Palestine',23,9,mobile?29:23,ice)}</g></g>`,true);
 }
 
 function water() {
