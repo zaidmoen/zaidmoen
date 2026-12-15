@@ -1,40 +1,63 @@
-<img src="./assets/identity/motion.svg" width="100%" alt="Zaid Mayyalleh — Backend Engineering / Applied AI" />
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 700px)" srcset="./assets/signal/hero-mobile-still.svg" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/signal/hero-still.svg" />
+  <source media="(max-width: 700px)" srcset="./assets/signal/hero-mobile.svg" />
+  <img src="./assets/signal/hero.svg" width="100%" alt="Zaid Mayyalleh · Backend engineering and applied AI · Palestine" />
+</picture>
 
-<p align="center"><a href="#engineering-dna">Engineering</a> · <a href="#selected-systems">Projects</a> · <a href="#activity">Activity</a> · <a href="#contact">Contact</a></p>
+I'm a **software engineering intern** and a student at **An-Najah**. I build backend services and developer tools, with a focus on reliability, distributed systems and applied AI.
 
-## 01 / Identity
+I'm open to junior software engineering roles and collaborations. [Email me](mailto:zmayyalleh@gmail.com) · [LinkedIn](https://www.linkedin.com/in/zaid-mayyalleh-307499376/)
 
-I'm **Zaid Mayyalleh**, a software engineering intern and university student based in Palestine. I work on backend systems, applied intelligence and developer tooling, with a particular interest in reliability and architecture.
+## Selected projects
 
-```text
-git log --career
-  ● Harri              / Software engineering training
-  ● Apex Intelligence  / Team leadership
-  ● NAI AI Association / Technical leadership
-  ● An-Najah           / University studies
-```
+<a href="https://github.com/zaidmoen/apex-flowguard">
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 700px)" srcset="./assets/signal/flowguard-mobile-still.svg" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/signal/flowguard-still.svg" />
+  <source media="(max-width: 700px)" srcset="./assets/signal/flowguard-mobile.svg" />
+  <img src="./assets/signal/flowguard.svg" width="100%" alt="APEX FlowGuard — Detect possible leaks in a simulated water network using pressure changes. FastAPI, WNTR and React." />
+</picture>
+</a>
 
-## Engineering DNA
+<a href="https://github.com/zaidmoen/library-release-orchestrator">
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 700px)" srcset="./assets/signal/release-mobile-still.svg" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/signal/release-still.svg" />
+  <source media="(max-width: 700px)" srcset="./assets/signal/release-mobile.svg" />
+  <img src="./assets/signal/release.svg" width="100%" alt="Library Release Orchestrator — Check dependencies before releasing changes out of order. Python and Git." />
+</picture>
+</a>
 
-<img src="./assets/identity/dna.svg" width="100%" alt="Engineering interests: backend, distributed systems, applied AI and developer tooling" />
+<a href="https://github.com/zaidmoen/MergeWitness">
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 700px)" srcset="./assets/signal/merge-mobile-still.svg" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/signal/merge-still.svg" />
+  <source media="(max-width: 700px)" srcset="./assets/signal/merge-mobile.svg" />
+  <img src="./assets/signal/merge.svg" width="100%" alt="MergeWitness — Find paths changed on both Git branches. Rust CLI with JSON output." />
+</picture>
+</a>
 
-**Toolkit:** Python · Django · FastAPI · TypeScript · React · C++ · PostgreSQL · SQL · Git · scikit-learn
+<a href="https://github.com/zaidmoen/telecomguard-ai">
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 700px)" srcset="./assets/signal/telecom-mobile-still.svg" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/signal/telecom-still.svg" />
+  <source media="(max-width: 700px)" srcset="./assets/signal/telecom-mobile.svg" />
+  <img src="./assets/signal/telecom.svg" width="100%" alt="TelecomGuard AI — Prepare customer churn data for classifier comparison. Django REST Framework and scikit-learn." />
+</picture>
+</a>
 
-## Selected systems
+[Browse all repositories](https://github.com/zaidmoen?tab=repositories)
 
-<img src="./assets/identity/projects.svg" width="100%" alt="Four selected engineering projects" />
+## Engineering background
 
-| System | Explore |
-| :--- | :--- |
-| APEX FlowGuard — hydraulic simulation and leak detection | [Source ↗](https://github.com/zaidmoen/apex-flowguard) |
-| Library Release Orchestrator — dependency-aware releases | [Source ↗](https://github.com/zaidmoen/library-release-orchestrator) |
-| TelecomGuard AI — machine learning evaluation | [Source ↗](https://github.com/zaidmoen/telecomguard-ai) |
-| MergeWitness — merge analysis | [Source ↗](https://github.com/zaidmoen/MergeWitness) |
+My experience includes software engineering training at **Harri**, team leadership at **Apex Intelligence** and technical leadership at the **NAI AI Association**.
+
+- **Backend and data** · Python, Django, FastAPI, PostgreSQL, SQL
+- **Interfaces and ML** · TypeScript, React, scikit-learn
+- **Systems and tools** · C++, Rust, Git
 
 ## Activity
-
-
-<sub>03 / ENGINEERING ANALYTICS</sub>
 
 <a href="https://github.com/zaidmoen?tab=overview">
 <picture>
@@ -43,7 +66,10 @@ git log --career
 </picture>
 </a>
 
-<sub>Commit calendar · Authored commits in owned original public repositories, not the full GitHub contribution count.</sub>
+<sub>Commits I authored on default branches of my own public, non-fork repositories. [How these metrics work](./docs/profile-maintenance.md#statistics)</sub>
+
+<details>
+<summary>Public repository stats, monthly activity and languages</summary>
 
 <a href="https://github.com/zaidmoen?tab=repositories">
 <picture>
@@ -57,13 +83,4 @@ git log --career
   <img src="./assets/stats/github-details.svg" width="100%" alt="Monthly authored commits with the current partial month highlighted, and primary language distribution by original public repository count." />
 </picture>
 
-<sub>Public metrics only · Daily refresh · Monthly activity excludes private repos and forks and reflects default-branch commit history. <a href="./docs/profile-maintenance.md#statistics">Metric definitions</a>.</sub>
-
-
-## Contact
-
-Open to junior software engineering roles and engineering collaboration.
-
-[Email](mailto:zmayyalleh@gmail.com) · [LinkedIn](https://www.linkedin.com/in/zaid-mayyalleh-307499376/) · [Repositories](https://github.com/zaidmoen?tab=repositories)
-
-<p align="center"><sub>DESIGNED WITH INTENT / BUILT TO EVOLVE</sub></p>
+</details>

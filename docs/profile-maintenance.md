@@ -1,10 +1,10 @@
 # Profile maintenance
 
-The active profile uses **Terminal Identity**: dark blue-black surfaces, neutral typography, restrained periwinkle and teal accents. All active artwork is self-contained repository-hosted SVG. See [the identity guide](visual-identity.md).
+The active profile uses self-contained SVGs in `assets/signal/`. See the [visual identity guide](visual-identity.md) for build instructions.
 
 ## Statistics
 
-The daily **Refresh profile statistics** workflow uses GitHub's REST API and the built-in `GITHUB_TOKEN`. No personal token or paid service is needed. It is scheduled for **05:23 UTC**; GitHub may delay scheduled runs. The Terminal Analytics dashboard shows the actual last successful refresh, not a live counter. Its five metric cards, monthly bar chart (current month outlined as partial) and repository-language distribution are visible directly in the README. The peak month is the highest completed month; it excludes the current partial month. Monthly counts use default-branch history from the per-repository commits endpoint. The rolling 365-day calendar is collected in the same API pass, and shows active days, the longest consecutive active-day streak and the busiest day. Its colors represent daily counts: 0, 1–2, 3–5, 6–10 and 11+. The daily calendar excludes private, forked and other-owned repositories, PRs, issues and reviews; it is deliberately not labeled as GitHub's full contribution graph. Dates are UTC. Older snapshots without daily history display a clear pending-refresh message instead of simulated activity.
+The daily **Refresh profile statistics** workflow uses GitHub's REST API and the built-in `GITHUB_TOKEN`. No personal token or paid service is needed. It is scheduled for **05:23 UTC**; GitHub may delay scheduled runs. The Terminal Analytics dashboard shows the actual last successful refresh, not a live counter. Its five metric cards, monthly bar chart (current month outlined as partial) and repository-language distribution are available in the expandable Activity section. The peak month is the highest completed month; it excludes the current partial month. Monthly counts use default-branch history from the per-repository commits endpoint. The rolling 365-day calendar is collected in the same API pass, and shows active days, the longest consecutive active-day streak and the busiest day. Its colors represent daily counts: 0, 1–2, 3–5, 6–10 and 11+. The daily calendar excludes private, forked and other-owned repositories, PRs, issues and reviews; it is deliberately not labeled as GitHub's full contribution graph. Dates are UTC. Older snapshots without daily history display a clear pending-refresh message instead of simulated activity.
 
 | Metric | Definition |
 | --- | --- |
@@ -21,7 +21,7 @@ The compact snapshot is saved in `assets/stats/github-stats.json`. API errors or
 ### Run locally
 
 ```bash
-python3 -m unittest discover -s tests -v
+python3 -X utf8 -m unittest discover -s tests -v
 python3 scripts/update_stats.py
 ```
 
@@ -35,14 +35,10 @@ python3 scripts/update_stats.py --from-snapshot assets/stats/github-stats.json
 
 To refresh manually, open **Actions → Refresh profile statistics → Run workflow**. If the schedule is disabled by GitHub after repository inactivity, re-enable it there. A protected default branch may reject the bot's push; do not weaken protection to make the job run. In that case, change the refresh workflow to open a PR for generated assets.
 
-## Artwork and motion
+## Artwork and links
 
-The active terminal hero, four project cards, and toolkit live in `assets/terminal/`, with desktop and mobile SVG variants. Edit them directly; the legacy generator (`scripts/build_artwork.mjs`) only rebuilds older artwork. The hero uses CSS-only cursor blink, entrance reveals and animated data paths; reduced-motion preferences disable these effects. No GIF, external fonts, JavaScript or external image service is used by the active profile. Prior artwork remains archived in its original directories.
+The profile links to APEX FlowGuard, Library Release Orchestrator, MergeWitness and TelecomGuard AI. Each diagram has a description, direct repository link and mobile and still variants. The artwork uses no external services, remote fonts or client-side scripts. Older artwork is retained for reference.
 
-## Content and links
-
-The README highlights APEX FlowGuard (prototype), TelecomGuard AI (in development), NAI AI Hub, and Library Release Orchestrator (proof of concept). Earlier projects remain in the expandable project list. Project cards use conceptual labels, not fabricated metrics or screenshots. Contact links are unchanged.
-
-Native Markdown/HTML navigation, links, and expandable details work within GitHub's README renderer. The language and activity breakdown is expandable to keep the default profile concise. Application frameworks such as React or Three.js do not execute inside a profile README.
+The public commit calendar stays visible. Expand the summary beneath it for the overview, monthly activity and language breakdown.
 
 Sources: [GitHub REST repository API](https://docs.github.com/en/rest/repos/repos#list-repositories-for-a-user), [GitHub commit search API](https://docs.github.com/en/rest/search/search#search-commits), [scheduled workflows](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule), [workflow token permissions](https://docs.github.com/en/actions/reference/authentication-in-a-workflow), and [reduced-motion preference](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-motion).
