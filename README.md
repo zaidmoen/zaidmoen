@@ -1,4 +1,4 @@
-<img src="./assets/identity/hero.svg" width="100%" alt="Zaid Mayyalleh — Backend Engineering / Applied AI" />
+<img src="./assets/identity/motion.svg" width="100%" alt="Zaid Mayyalleh — Backend Engineering / Applied AI" />
 
 <p align="center"><a href="#engineering-dna">Engineering</a> · <a href="#selected-systems">Projects</a> · <a href="#activity">Activity</a> · <a href="#contact">Contact</a></p>
 
