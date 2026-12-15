@@ -1,6 +1,8 @@
 # Zaid Mayyalleh’s GitHub profile
 
-The name and role are always visible. A signal traces the Z, then smaller paths illustrate water flow, release ordering, branch comparison and data preparation. The drawings are conceptual. No project illustration reports live results.
+The banner connects Zaid’s toolkit to his engineering interests through a server and a neural network. The moving lights illustrate data flow. The project diagrams illustrate water flow, release ordering, branch comparison and data preparation. These are conceptual drawings.
+
+The generator embeds the original AI-generated illustration from `assets/signal/neural.jpg` in each banner. The light paths use coordinates on its 1902 × 827 canvas. If the illustration changes, realign the paths in `neuralArt` and `hero`. No remote graphics are loaded.
 
 The artwork pairs a midnight background (`#0b101a`) with periwinkle (`#a8b3ff`), mint (`#60e6d3`) and off-white (`#f4f7ff`). Project headings and the name use outlines from [Space Grotesk Bold](https://github.com/floriankarsten/space-grotesk), designed by Florian Karsten and distributed under the SIL Open Font License 1.1. Body copy uses system fonts.
 

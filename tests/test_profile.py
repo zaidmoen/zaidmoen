@@ -1,5 +1,6 @@
 """Check the responsive README assets without a browser or network access."""
 from pathlib import Path
+import base64
 import re
 import unittest
 import xml.etree.ElementTree as ET
@@ -33,4 +34,11 @@ class ProfileTests(unittest.TestCase):
                     self.assertEqual(ET.fromstring(moving).get("viewBox"),
                                      ET.fromstring(still).get("viewBox"))
                     for svg in images:
-                        self.assertNotRegex(svg, r'<script|<image|<foreignObject|@import')
+                        self.assertNotRegex(svg, r'<script|<foreignObject|@import')
+                        images_in_svg = ET.fromstring(svg).findall(".//{*}image")
+                        self.assertEqual(len(images_in_svg), 1 if name == "hero" else 0)
+                        for element in images_in_svg:
+                            prefix, data = element.attrib["href"].split(",", 1)
+                            self.assertEqual(prefix, "data:image/jpeg;base64")
+                            self.assertEqual(base64.b64decode(data, validate=True),
+                                             (ROOT / "assets/signal/neural.jpg").read_bytes())

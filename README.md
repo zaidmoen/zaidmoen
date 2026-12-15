@@ -2,7 +2,7 @@
   <source media="(prefers-reduced-motion: reduce) and (max-width: 700px)" srcset="./assets/signal/hero-mobile-still.svg" />
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/signal/hero-still.svg" />
   <source media="(max-width: 700px)" srcset="./assets/signal/hero-mobile.svg" />
-  <img src="./assets/signal/hero.svg" width="100%" alt="Zaid Mayyalleh · Backend engineering and applied AI · Palestine" />
+  <img src="./assets/signal/hero.svg" width="100%" alt="Zaid Mayyalleh · Backend engineering and applied AI · Palestine. Python, TypeScript, SQL and C++ for APIs, ML models, data pipelines and developer tools." />
 </picture>
 
 I'm a **software engineering intern** and a student at **An-Najah**. I build backend services and developer tools, with a focus on reliability, distributed systems and applied AI.
