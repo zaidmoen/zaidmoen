@@ -1,5 +1,5 @@
 // Run from the repository root. Build instructions are in docs/visual-identity.md.
-import { mkdirSync, writeFileSync } from 'node:fs';
+import { mkdirSync, writeFileSync, readFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import opentype from 'opentype.js';
 
@@ -39,6 +39,13 @@ const motion = `<style>
 </style>`;
 
 function save(id,title,w,h,art,hero=false) {
+  const css = hero ? `<style>
+@keyframes move {from{stroke-dashoffset:8}to{stroke-dashoffset:-112}}
+@keyframes flash {0%,55%,100%{opacity:.06} 72%{opacity:.95}}
+.travel {animation:move 3.2s linear infinite}
+.spark {animation:flash 3.2s ease-in-out infinite}
+@media (prefers-reduced-motion: reduce){.travel,.spark{animation:none;display:none}}
+</style>` : motion;
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img" aria-labelledby="title">
 <title id="title">${escape(title)}</title>
 <defs>
@@ -49,7 +56,7 @@ function save(id,title,w,h,art,hero=false) {
 </radialGradient>
 <clipPath id="crop"><rect width="${w}" height="${h}" rx="17"/></clipPath>
 </defs>
-${motion}
+${css}
 <g clip-path="url(#crop)" stroke-linejoin="round" stroke-linecap="round">
 <rect width="${w}" height="${h}" fill="url(#night)"/>
 ${art}
@@ -57,51 +64,92 @@ ${art}
 </g></svg>\n`;
   writeFileSync(`${dir}/${id}.svg`,svg);
   // Serve a still image even in browsers that ignore media features within embedded SVGs.
-  const still = svg.replace(motion,'').replace(/<path [^>]*class="travel"[^>]*\/>/g,'')
+  const still = svg.replace(css,'').replace(/<circle class="spark"[^>]*\/>/g,'').replace(/<path [^>]*class="travel"[^>]*\/>/g,'')
     .replace(/<circle class="ring"[^>]*\/>/g,'');
   writeFileSync(`${dir}/${id}-still.svg`,still);
 }
 
-// A single continuous folded Z, with parallel tracks on the upper face.
-function monogram() {
-  const face = 'M-112 -129 H130 V-76 L-47 68 H130 V125 H-130 V72 L47 -72 H-112 Z';
-  const lanes = repeat(7,i=>{
-    const j=i-3;
-    const d=`M-112 ${-100+j*7} H${120-j*2} L${-122-j*2} ${97+j*7} H130`;
-    return line(d,'#0a1a40',2,'opacity=".5"') + (i%2===0 ? pulse(d,'#f4ffff',5.6,0.25+i*.23,4) : '');
-  });
-  return `<g transform="skewX(-9)">
-${repeat(12,i=>`<path transform="translate(${(i-12)*2} ${(12-i)*3})" d="${face}" fill="#0e1a34" stroke="url(#ink)" stroke-width="1.2" stroke-opacity="${i%4===0?.95:.48}"/>`)}
-<path d="${face}" fill="url(#ink)" stroke="#c7e7ff" stroke-width="1.8"/>
-${lanes}
+// The server and brain artwork is embedded so GitHub only needs the SVG itself.
+const illustration = readFileSync(`${dir}/neural.jpg`).toString('base64');
+const colors = ['#55b5ff','#ae91ff','#39e2d0','#ffc16d'];
+const inputs = ['Python','TypeScript','SQL','C++'];
+const outputs = ['Backend APIs','ML models','Data pipelines','Dev tools'];
+const symbols = [
+  'M-13 -10 L-3 0 -13 10 M1 10 H14',
+  'M-8 -8 L-16 0 -8 8 M8 -8 L16 0 8 8 M3 -13 L-3 13',
+  'M-12 -9 A12 5 0 1 0 12 -9 A12 5 0 1 0 -12 -9 V9 A12 5 0 0 0 12 9 V-9 M-12 0 A12 5 0 0 0 12 0',
+  'M0 -14 L13 -7 V7 L0 14 -13 7 V-7 Z M-13 -7 L0 0 13 -7 M0 0 V14',
+  'M-8 -13 H8 Q12 -13 12 -9 V-3 H-12 V-9 Q-12 -13 -8 -13 Z M-12 3 H12 V9 Q12 13 8 13 H-8 Q-12 13 -12 9 Z M-7 -8 h2 M-7 8 h2',
+  'M-7 -9 L5 -3 M-7 9 L5 3 M-14 -10 a4 4 0 1 0 8 0 a4 4 0 1 0 -8 0 M-14 10 a4 4 0 1 0 8 0 a4 4 0 1 0 -8 0 M4 0 a5 5 0 1 0 10 0 a5 5 0 1 0 -10 0',
+  'M-14 -12 H-5 V-3 H-14 Z M5 3 H14 V12 H5 Z M-5 -8 H5 Q10 -8 10 -3 V2 M-14 8 H-3 M-7 4 L-3 8 -7 12',
+  'M-12 7 L0 -5 A9 9 0 0 1 11 -14 L5 -8 10 -3 16 -9 A9 9 0 0 1 5 0 L-7 12 Q-13 17 -15 11 Z'
+];
+
+function label(x,y,i,right) {
+  const c=colors[i], w=right?244:210;
+  return `<g transform="translate(${x} ${y})">
+<rect y="-29" width="${w}" height="58" rx="11" fill="${c}" fill-opacity=".13" stroke="${c}" stroke-opacity=".58" stroke-width="1.5"/>
+<rect y="-29" width="57" height="58" rx="11" fill="${c}" fill-opacity=".14"/>
+<g transform="translate(28 0)">${line(symbols[i+(right?4:0)],c,2.5)}</g>
+${text((right?outputs:inputs)[i],71,9,24,white)}</g>`;
+}
+
+function connection(d,c,i,arrow=false) {
+  return line(d,c,8,'opacity=".14" filter="url(#blur)"')+line(d,c,2.4,'opacity=".94"')+
+    pulse(d,white,3.2,.3+i*.58,3.6)+(arrow?line(arrow,c,2.8):'');
+}
+
+function neuralArt(x,y,width) {
+  // Coordinates follow the three most visible optical fibers on the original 1902 x 827 plate.
+  const paths = [
+    'M612 245 C754 261 785 397 1006 320',
+    'M613 325 C760 314 825 460 1033 390',
+    'M614 545 C754 530 821 362 1053 451'
+  ];
+  const sparks=[[1092,333],[1342,300],[1506,110],[1377,450],[1575,355],[1643,312],[1148,456]];
+  return `<g transform="translate(${x} ${y}) scale(${width/1902})">
+<image width="1902" height="827" href="data:image/jpeg;base64,${illustration}" mask="url(#fade)"/>
+${paths.map((d,i)=>pulse(d,'#ffffff',3.2,1.05+i*.78,5)).join('\n')}
+${sparks.map(([px,py],i)=>`<g transform="translate(${px} ${py})"><circle class="spark" r="18" fill="#fff" opacity=".12" filter="url(#bloom)" style="animation-delay:-${i*.43}s"/></g>`).join('\n')}
 </g>`;
 }
 
 function hero(mobile) {
-  const [w,h]=mobile?[720,462]:[1120,438];
-  const ribbon = repeat(32,i=>{
-    const d=`M-430 ${60+i*6} C-225 ${60+i*8} -305 ${-215+i*7} -96 ${-166+i*5} S130 ${234-i*9} 385 ${98-i*12}`;
-    return line(d,'url(#field)',1.1,`opacity="${(.09+.24*Math.sin(Math.PI*i/31)).toFixed(2)}"`);
+  const [w,h]=mobile?[840,758]:[1320,522];
+  const defs = `<defs>
+<filter id="blur" x="-50%" y="-100%" width="200%" height="300%"><feGaussianBlur stdDeviation="3"/></filter>
+<filter id="bloom" x="-150%" y="-150%" width="400%" height="400%"><feGaussianBlur stdDeviation="9"/></filter>
+<linearGradient id="edges"><stop stop-color="black"/><stop offset=".055" stop-color="white"/><stop offset=".955" stop-color="white"/><stop offset="1" stop-color="black"/></linearGradient>
+<linearGradient id="ends" x2="0" y2="1"><stop stop-color="black"/><stop offset=".06" stop-color="white"/><stop offset=".94" stop-color="white"/><stop offset="1" stop-color="black"/></linearGradient>
+<mask id="vertical"><rect width="1902" height="827" fill="url(#ends)"/></mask>
+<mask id="fade"><rect width="1902" height="827" mask="url(#vertical)" fill="url(#edges)"/></mask>
+<radialGradient id="sky" cx=".52" cy="0" r=".93"><stop stop-color="#081c32"/><stop offset=".40" stop-color="#010b1c"/><stop offset="1" stop-color="#010916"/></radialGradient>
+</defs>
+<rect width="${w}" height="${h}" fill="url(#sky)"/>`;
+  const header = mobile ?
+    heading('Zaid Mayyalleh',36,92,81,755)+text('Backend Engineering  /  Applied AI',40,150,38,ice):
+    heading('Zaid Mayyalleh',38,81,70,635)+text('Backend Engineering  /  Applied AI',42,132,31,ice)+
+    text('@zaidmoen',1131,70,28,mint,true)+text('Palestine',1176,112,25,ice)+
+    line('M1151 112 Q1140 98 1140 93 A11 11 0 1 1 1162 93 Q1162 98 1151 112 Z',ice,2.3)+dot(1151,93,2,ice,ice);
+  const desktop = () => neuralArt(258,147,778)+repeat(4,i=>{
+    const y=212+i*78;
+    const dest=263+i*47;
+    const sx=[940,977,956,914][i],sy=[261,309,352,389][i];
+    return connection(`M248 ${y} C294 ${y} 286 ${dest} 332 ${dest}`,colors[i],i)+
+      connection(`M${sx} ${sy} C1014 ${sy} 994 ${y} 1028 ${y}`,colors[i],i+2,`M1019 ${y-7} l9 7 -9 7`)+
+      label(38,y,i,false)+label(1038,y,i,true);
   });
-  const x=mobile?38:58;
-  const top=mobile?115:127;
-  const size=mobile?83:108;
-  const gap=mobile?81:103;
-  const role=mobile?288:302;
-  const bottom=mobile?398:379;
-  const command = `<clipPath id="typing"><rect class="typed" x="0" y="-36" width="260" height="50"/></clipPath>
-${line('M0 -17 L10 -8 L0 1',mint,3)}
-<g clip-path="url(#typing)">${text('@zaidmoen',25,0,mobile?30:24,mint,true)}</g>`;
+  const phone = () => neuralArt(8,247,824)+repeat(4,i=>{
+    const cx=111+i*206, c=colors[i];
+    const ax=96+i*55, bx=538+i*57;
+    const top=[313,288,290,303][i], bottom=[473,491,527,520][i];
+    return connection(`M${cx} 244 C${cx} 272 ${ax} 254 ${ax} ${top}`,c,i)+
+      connection(`M${bx} ${bottom} C${bx} 599 ${cx} 566 ${cx} 622`,c,i+1)+
+      repeat(2,j=>`<g transform="translate(${cx} ${j?652:216})"><rect x="-98" y="-28" width="196" height="56" rx="12" stroke="${c}" stroke-opacity=".55" fill="${c}" fill-opacity=".14"/>
+<text text-anchor="middle" y="10" font-size="32" fill="${white}" font-family="Arial,sans-serif">${(j?['APIs','ML models','Pipelines','Dev tools']:inputs)[i]}</text></g>`);
+  })+text('@zaidmoen',32,733,28,mint,true)+text('Palestine',689,733,28,ice);
   save(mobile?'hero-mobile':'hero','Zaid Mayyalleh · Backend engineering and applied AI · Palestine',w,h,
-    `<g transform="translate(${mobile?'584 124) scale(.65':'853 206) scale(1.08'})">${ribbon}${monogram()}</g>
-${heading('Zaid',x-4,top,size,w*.46)}
-${heading('Mayyalleh',x-4,top+gap,size,mobile?378:550)}
-${text('Backend engineering & applied AI',x,role,mobile?34:31,white)}
-${line(`M${x} ${bottom-53} H${mobile?682:555}`,'#33415a',1.5)}
-<g transform="translate(${x} ${bottom})">${command}</g>
-<g transform="translate(${mobile?483:406} ${bottom-9})">
-${line('M0 11 Q-10 0 -10 -5 A10 10 0 1 1 10 -5 Q10 0 0 11 Z',lilac,2.4)}
-${dot(0,-5,2,lilac,lilac)}${text('Palestine',22,9,mobile?30:23,ice)}</g>`,true);
+    defs+header+(mobile?phone():desktop()),true);
 }
 
 function water() {
