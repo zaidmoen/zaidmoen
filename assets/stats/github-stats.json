@@ -1,16 +1,16 @@
 {
   "user": "zaidmoen",
-  "updated_at": "2026-12-17T11:47:28Z",
+  "updated_at": "2026-12-18T11:28:13Z",
   "scope": "Public data only; repository metrics exclude forks.",
-  "original_repositories": 48,
+  "original_repositories": 49,
   "stars": 54,
   "followers": 27,
-  "public_commits": 1219,
-  "commits_last_12_months": 1098,
+  "public_commits": 1222,
+  "commits_last_12_months": 1101,
   "languages": [
     {
       "name": "Python",
-      "repositories": 18
+      "repositories": 19
     },
     {
       "name": "C++",
@@ -22,7 +22,7 @@
     },
     {
       "name": "TypeScript",
-      "repositories": 5
+      "repositories": 4
     },
     {
       "name": "HTML",
@@ -57,7 +57,7 @@
       "repositories": 1
     }
   ],
-  "repositories_without_language": 2,
+  "repositories_without_language": 3,
   "monthly_commits": [
     {
       "month": "2026-01",
@@ -105,7 +105,7 @@
     },
     {
       "month": "2026-12",
-      "count": 175
+      "count": 178
     }
   ],
   "sources": [
@@ -115,10 +115,6 @@
     "https://api.github.com/repos/zaidmoen/{repo}/commits"
   ],
   "daily_commits": [
-    {
-      "date": "2025-12-18",
-      "count": 0
-    },
     {
       "date": "2025-12-19",
       "count": 0
@@ -1573,7 +1569,11 @@
     },
     {
       "date": "2026-12-17",
-      "count": 7
+      "count": 10
+    },
+    {
+      "date": "2026-12-18",
+      "count": 0
     }
   ],
   "active_repositories": [
@@ -1719,6 +1719,10 @@
     },
     {
       "name": "-python-journey",
+      "count": 3
+    },
+    {
+      "name": "CURSED-ENGINE",
       "count": 3
     },
     {
