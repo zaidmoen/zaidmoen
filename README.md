@@ -3,6 +3,15 @@
   <img src="./assets/silver/hero.jpg" width="100%" alt="Zaid Mayyalleh · Backend engineering and applied AI · Palestine. Python, TypeScript, SQL and C++ for APIs, ML models, data pipelines and developer tools." />
 </picture>
 
+## GitHub statistics · December 2026
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 700px)" srcset="./assets/final-form/stats-mobile-still.svg" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/final-form/stats-still.svg" />
+  <source media="(max-width: 700px)" srcset="./assets/final-form/stats-mobile.svg" />
+  <img src="./assets/final-form/stats.svg" width="100%" alt="December 20, 2026 · 230 stars received (including private repositories and forks), 1,794 commits, 134 pull requests, 104 merged, 60 repositories." />
+</picture>
+
 I’m a software engineering intern and a student at **An-Najah National University** in Nablus, Palestine. I build backend services and developer tools that help teams spot problems before they ship.
 
 **Open to junior roles and collaborations** · [Email](mailto:zmayyalleh@gmail.com) · [LinkedIn](https://www.linkedin.com/in/zaid-mayyalleh-307499376/) · [Repositories](https://github.com/zaidmoen?tab=repositories)
@@ -46,15 +55,6 @@ I trained in software engineering at **Harri**, lead **Apex Intelligence**, and 
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/final-form/stack-still.svg" />
   <source media="(max-width: 700px)" srcset="./assets/final-form/stack-mobile.svg" />
   <img src="./assets/final-form/stack.svg" width="100%" alt="Backend: Python, Django, FastAPI, PostgreSQL, SQL. Interfaces and ML: TypeScript, React, scikit-learn. Systems and tools: C++, Rust, Git." />
-</picture>
-
-## GitHub statistics · December 2026
-
-<picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 700px)" srcset="./assets/final-form/stats-mobile-still.svg" />
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/final-form/stats-still.svg" />
-  <source media="(max-width: 700px)" srcset="./assets/final-form/stats-mobile.svg" />
-  <img src="./assets/final-form/stats.svg" width="100%" alt="December 20, 2026 · 230 stars received (including private repositories and forks), 1,794 commits, 134 pull requests, 104 merged, 60 repositories." />
 </picture>
 
 <picture>
