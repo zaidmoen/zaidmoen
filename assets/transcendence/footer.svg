@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="160" viewBox="0 0 1200 160"><title>Beyond the limits of perception.</title>
+<defs>
+<radialGradient id="a"><stop stop-color="#fff"/><stop offset=".08" stop-color="#e8caff"/><stop offset=".22" stop-color="#9b4bff"/><stop offset=".52" stop-color="#48208d" stop-opacity=".7"/><stop offset="1" stop-color="#11091e" stop-opacity="0"/></radialGradient>
+<linearGradient id="b" x2=".9" y2=".6"><stop stop-color="#341765"/><stop offset=".45" stop-color="#8650ca"/><stop offset="1" stop-color="#f7eaff"/></linearGradient>
+<linearGradient id="silver" x2="0" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#bca4ea"/></linearGradient></defs>
+<rect width="1200" height="160" rx="22" fill="#090711"/><rect x="1" y="1" width="1198" height="158" rx="21" fill="none" stroke="#49355d" stroke-width="2"/><g transform="translate(600 0) scale(-1 1)"><path class="line" stroke-dasharray="900" d="M600 4L425 48L480 79L306 146L393 76L320 9L245 37M425 48L322 26L198 0M393 76L556 133M306 146L174 142L90 160" stroke="#a880e3" fill="none" opacity=".6"/></g><g transform="translate(600 0) scale(1 1)"><path class="line" stroke-dasharray="900" d="M600 4L425 48L480 79L306 146L393 76L320 9L245 37M425 48L322 26L198 0M393 76L556 133M306 146L174 142L90 160" stroke="#a880e3" fill="none" opacity=".6"/></g><text x="600" y="92" font-family="Georgia,Liberation Serif,serif" text-anchor="middle" letter-spacing="0" font-size="45" fill="#f4eeff">Beyond the limits of perception.</text><style>@media (prefers-reduced-motion: no-preference){
+.light{animation:pulse 4s ease-in-out infinite alternate}
+.ring{animation:ring 26s linear infinite}
+.shard{animation:float 6s ease-in-out infinite alternate}
+.shine{animation:shine 8s ease-in-out infinite}
+.line{animation:draw 2.5s ease-out both}
+@keyframes pulse{from{opacity:.66}to{opacity:1}}
+@keyframes ring{to{transform:rotate(360deg)}}
+@keyframes float{to{transform:translateY(-6px)}}
+@keyframes shine{0%,65%{transform:translateX(-720px)}92%,100%{transform:translateX(700px)}}
+@keyframes draw{from{stroke-dashoffset:900}to{stroke-dashoffset:0}}
+}</style></svg>
