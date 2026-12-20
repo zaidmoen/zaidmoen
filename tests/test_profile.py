@@ -15,10 +15,13 @@ class ProfileTests(unittest.TestCase):
         self.assertTrue(sources)
         for filename in sources:
             with self.subTest(filename=filename):
-                ET.parse(ROOT / filename)
+                if filename.endswith(".jpg"):
+                    self.assertTrue((ROOT / filename).read_bytes().startswith(b"\xff\xd8"))
+                else:
+                    ET.parse(ROOT / filename)
 
     def test_transcendence_alternatives(self):
-        for name in ("hero", "flowguard", "release", "merge", "telecom", "stats", "stack", "footer"):
+        for name in ("stats", "stack", "footer"):
             for suffix in ("", "-mobile"):
                 with self.subTest(name=name, suffix=suffix):
                     folder = "final-form"
@@ -48,3 +51,14 @@ class ProfileTests(unittest.TestCase):
                 values = [int(node.text.replace(",", "")) for node in group]
                 self.assertEqual(values[-1], 0)
                 self.assertEqual(values, sorted(values, reverse=True))
+
+    def test_cinematic_projects(self):
+        for key in ("flowguard", "release", "merge", "telecom"):
+            for suffix in ("", "-mobile"):
+                path = f"assets/cinematic/{key}{suffix}.svg"
+                self.assertIn(f'"./{path}"', README)
+                svg = (ROOT / path).read_text()
+                self.assertIn("data:image/jpeg;base64,/9j/", svg)
+                self.assertNotRegex(svg, r"<script|<foreignObject|@import")
+        for suffix in ("", "-mobile"):
+            self.assertIn(f'"./assets/cinematic/hero{suffix}.jpg"', README)

@@ -1,8 +1,6 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 700px)" srcset="./assets/final-form/hero-mobile-still.svg" />
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/final-form/hero-still.svg" />
-  <source media="(max-width: 700px)" srcset="./assets/final-form/hero-mobile.svg" />
-  <img src="./assets/final-form/hero.svg" width="100%" alt="Zaid Mayyalleh · Backend engineering and applied AI · Palestine. Python, TypeScript, SQL and C++ for APIs, ML models, data pipelines and developer tools." />
+  <source media="(max-width: 700px)" srcset="./assets/cinematic/hero-mobile.jpg" />
+  <img src="./assets/cinematic/hero.jpg" width="100%" alt="Zaid Mayyalleh · Backend engineering and applied AI · Palestine. Python, TypeScript, SQL and C++ for APIs, ML models, data pipelines and developer tools." />
 </picture>
 
 I'm a **software engineering intern** and a student at **An-Najah**. I build backend services and developer tools, with a focus on reliability, distributed systems and applied AI.
@@ -13,37 +11,29 @@ I'm open to junior software engineering roles and collaborations. [Email me](mai
 
 <a href="https://github.com/zaidmoen/apex-flowguard">
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 700px)" srcset="./assets/final-form/flowguard-mobile-still.svg" />
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/final-form/flowguard-still.svg" />
-  <source media="(max-width: 700px)" srcset="./assets/final-form/flowguard-mobile.svg" />
-  <img src="./assets/final-form/flowguard.svg" width="100%" alt="APEX FlowGuard — Detect possible leaks in a simulated water network using pressure changes. FastAPI, WNTR and React." />
+  <source media="(max-width: 700px)" srcset="./assets/cinematic/flowguard-mobile.svg" />
+  <img src="./assets/cinematic/flowguard.svg" width="100%" alt="APEX FlowGuard — Detect possible leaks in a simulated water network using pressure changes. FastAPI, WNTR and React." />
 </picture>
 </a>
 
 <a href="https://github.com/zaidmoen/library-release-orchestrator">
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 700px)" srcset="./assets/final-form/release-mobile-still.svg" />
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/final-form/release-still.svg" />
-  <source media="(max-width: 700px)" srcset="./assets/final-form/release-mobile.svg" />
-  <img src="./assets/final-form/release.svg" width="100%" alt="Library Release Orchestrator — Check dependencies before releasing changes out of order. Python and Git." />
+  <source media="(max-width: 700px)" srcset="./assets/cinematic/release-mobile.svg" />
+  <img src="./assets/cinematic/release.svg" width="100%" alt="Library Release Orchestrator — Check dependencies before releasing changes out of order. Python and Git." />
 </picture>
 </a>
 
 <a href="https://github.com/zaidmoen/MergeWitness">
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 700px)" srcset="./assets/final-form/merge-mobile-still.svg" />
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/final-form/merge-still.svg" />
-  <source media="(max-width: 700px)" srcset="./assets/final-form/merge-mobile.svg" />
-  <img src="./assets/final-form/merge.svg" width="100%" alt="MergeWitness — Find paths changed on both Git branches. Rust CLI with JSON output." />
+  <source media="(max-width: 700px)" srcset="./assets/cinematic/merge-mobile.svg" />
+  <img src="./assets/cinematic/merge.svg" width="100%" alt="MergeWitness — Find paths changed on both Git branches. Rust CLI with JSON output." />
 </picture>
 </a>
 
 <a href="https://github.com/zaidmoen/telecomguard-ai">
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 700px)" srcset="./assets/final-form/telecom-mobile-still.svg" />
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/final-form/telecom-still.svg" />
-  <source media="(max-width: 700px)" srcset="./assets/final-form/telecom-mobile.svg" />
-  <img src="./assets/final-form/telecom.svg" width="100%" alt="TelecomGuard AI — Prepare customer churn data for classifier comparison. Django REST Framework and scikit-learn." />
+  <source media="(max-width: 700px)" srcset="./assets/cinematic/telecom-mobile.svg" />
+  <img src="./assets/cinematic/telecom.svg" width="100%" alt="TelecomGuard AI — Prepare customer churn data for classifier comparison. Django REST Framework and scikit-learn." />
 </picture>
 </a>
 
