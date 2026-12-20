@@ -21,7 +21,7 @@ class ProfileTests(unittest.TestCase):
         for name in ("hero", "flowguard", "release", "merge", "telecom", "stats", "stack", "footer"):
             for suffix in ("", "-mobile"):
                 with self.subTest(name=name, suffix=suffix):
-                    folder = "transcendence"
+                    folder = "final-form"
                     stem = f"assets/{folder}/{name}{suffix}"
                     images = []
                     for ending in (".svg", "-still.svg"):
@@ -41,7 +41,7 @@ class ProfileTests(unittest.TestCase):
 
     def test_counter_totals(self):
         for suffix in ("", "-mobile"):
-            root = ET.parse(ROOT / f"assets/transcendence/stats{suffix}.svg")
+            root = ET.parse(ROOT / f"assets/final-form/stats{suffix}.svg")
             groups = root.findall(".//{*}g[@class='ticks']")
             self.assertEqual([g[0].text for g in groups], ["225", "1,794", "134", "60"])
             for group in groups:
