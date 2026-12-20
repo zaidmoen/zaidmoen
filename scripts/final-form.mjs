@@ -83,7 +83,7 @@ for(const mobile of [false,true]){
  save(k,frame(mobile?376:260,k,group(mobile?513:956,mobile?102:130,mobile?.44:.92,glow(0,0,206)+'<g class="drift">'+scene(i)+'</g>')+labels+`<path d="M${w-54} 40l18 -18h-16m16 0v16" stroke="#d2c1ef" stroke-width="2" fill="none"/>`))
  })
  let stat=updateStars(old('stats'))
- save('stats',stat.slice(0,stat.indexOf('<g transform')).replace('#0c0914','#07060e')+defs+group(mobile?280:600,mobile?159:165,1,jewel())+stat.slice(stat.indexOf('<text')))
+ save('stats',stat.slice(0,stat.indexOf('<g transform')).replace('#0c0914','#07060e')+defs+group(mobile?280:600,mobile?159:165,1,jewel()+`<circle r="55" fill="#100922" stroke="#c8a5ff" stroke-width="1.4"/><text y="9" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="49" fill="#fff">A−</text><text y="31" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" letter-spacing="2" fill="#dbc4ff">RANK</text>`)+stat.slice(stat.indexOf('<text')))
  save('stack',old('stack').replace('#090711','#07060e'))
  save('footer',frame(152,'Beyond the limits of perception.',stars(50,w,152)+group(0,80,.68,shards(12))+group(w,80,.68,shards(12))+text(w/2,89,mobile?31:44,'Beyond the limits of perception.','text-anchor="middle" font-family="Georgia,serif" font-style="italic"')))
  }

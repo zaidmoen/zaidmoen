@@ -9,8 +9,10 @@
   <source media="(prefers-reduced-motion: reduce) and (max-width: 700px)" srcset="./assets/final-form/stats-mobile-still.svg" />
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/final-form/stats-still.svg" />
   <source media="(max-width: 700px)" srcset="./assets/final-form/stats-mobile.svg" />
-  <img src="./assets/final-form/stats.svg" width="100%" alt="December 20, 2026 · 230 stars received (including private repositories and forks), 1,794 commits, 134 pull requests, 104 merged, 60 repositories." />
+  <img src="./assets/final-form/stats.svg" width="100%" alt="December 20, 2026 · Estimated rank A− · 230 stars received (including private repositories and forks), 1,794 commits, 134 pull requests, 104 merged, 60 repositories." />
 </picture>
+
+<sub>Estimated rank **A−** · [GitHub Readme Stats formula](https://github.com/anuraghazra/github-readme-stats/blob/master/src/calculateRank.js) · All commits · December 2026</sub>
 
 I’m a software engineering intern and a student at **An-Najah National University** in Nablus, Palestine. I build backend services and developer tools that help teams spot problems before they ship.
 
