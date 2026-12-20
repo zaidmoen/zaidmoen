@@ -1,6 +1,5 @@
 """Check the responsive README assets without a browser or network access."""
 from pathlib import Path
-import base64
 import re
 import unittest
 import xml.etree.ElementTree as ET
@@ -18,11 +17,11 @@ class ProfileTests(unittest.TestCase):
             with self.subTest(filename=filename):
                 ET.parse(ROOT / filename)
 
-    def test_signal_alternatives(self):
-        for name in ("hero", "flowguard", "release", "merge", "telecom"):
+    def test_transcendence_alternatives(self):
+        for name in ("hero", "flowguard", "release", "merge", "telecom", "stats", "stack", "footer"):
             for suffix in ("", "-mobile"):
                 with self.subTest(name=name, suffix=suffix):
-                    folder = "signal" if name == "hero" else "kyoka"
+                    folder = "transcendence"
                     stem = f"assets/{folder}/{name}{suffix}"
                     images = []
                     for ending in (".svg", "-still.svg"):
@@ -37,9 +36,15 @@ class ProfileTests(unittest.TestCase):
                     for svg in images:
                         self.assertNotRegex(svg, r'<script|<foreignObject|@import')
                         images_in_svg = ET.fromstring(svg).findall(".//{*}image")
-                        self.assertEqual(len(images_in_svg), 1 if name == "hero" else 0)
-                        for element in images_in_svg:
-                            prefix, data = element.attrib["href"].split(",", 1)
-                            self.assertEqual(prefix, "data:image/jpeg;base64")
-                            self.assertEqual(base64.b64decode(data, validate=True),
-                                             (ROOT / "assets/signal/neural.jpg").read_bytes())
+                        self.assertFalse(images_in_svg)
+                        self.assertIn("<title>", svg)
+
+    def test_counter_totals(self):
+        for suffix in ("", "-mobile"):
+            root = ET.parse(ROOT / f"assets/transcendence/stats{suffix}.svg")
+            groups = root.findall(".//{*}g[@class='ticks']")
+            self.assertEqual([g[0].text for g in groups], ["225", "1,794", "134", "60"])
+            for group in groups:
+                values = [int(node.text.replace(",", "")) for node in group]
+                self.assertEqual(values[-1], 0)
+                self.assertEqual(values, sorted(values, reverse=True))
