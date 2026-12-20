@@ -22,7 +22,8 @@ class ProfileTests(unittest.TestCase):
         for name in ("hero", "flowguard", "release", "merge", "telecom"):
             for suffix in ("", "-mobile"):
                 with self.subTest(name=name, suffix=suffix):
-                    stem = f"assets/signal/{name}{suffix}"
+                    folder = "signal" if name == "hero" else "kyoka"
+                    stem = f"assets/{folder}/{name}{suffix}"
                     images = []
                     for ending in (".svg", "-still.svg"):
                         self.assertIn(f'"./{stem}{ending}"', README)

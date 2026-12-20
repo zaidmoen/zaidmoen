@@ -13,37 +13,37 @@ I'm open to junior software engineering roles and collaborations. [Email me](mai
 
 <a href="https://github.com/zaidmoen/apex-flowguard">
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 700px)" srcset="./assets/signal/flowguard-mobile-still.svg" />
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/signal/flowguard-still.svg" />
-  <source media="(max-width: 700px)" srcset="./assets/signal/flowguard-mobile.svg" />
-  <img src="./assets/signal/flowguard.svg" width="100%" alt="APEX FlowGuard — Detect possible leaks in a simulated water network using pressure changes. FastAPI, WNTR and React." />
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 700px)" srcset="./assets/kyoka/flowguard-mobile-still.svg" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/kyoka/flowguard-still.svg" />
+  <source media="(max-width: 700px)" srcset="./assets/kyoka/flowguard-mobile.svg" />
+  <img src="./assets/kyoka/flowguard.svg" width="100%" alt="APEX FlowGuard — Detect possible leaks in a simulated water network using pressure changes. FastAPI, WNTR and React." />
 </picture>
 </a>
 
 <a href="https://github.com/zaidmoen/library-release-orchestrator">
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 700px)" srcset="./assets/signal/release-mobile-still.svg" />
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/signal/release-still.svg" />
-  <source media="(max-width: 700px)" srcset="./assets/signal/release-mobile.svg" />
-  <img src="./assets/signal/release.svg" width="100%" alt="Library Release Orchestrator — Check dependencies before releasing changes out of order. Python and Git." />
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 700px)" srcset="./assets/kyoka/release-mobile-still.svg" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/kyoka/release-still.svg" />
+  <source media="(max-width: 700px)" srcset="./assets/kyoka/release-mobile.svg" />
+  <img src="./assets/kyoka/release.svg" width="100%" alt="Library Release Orchestrator — Check dependencies before releasing changes out of order. Python and Git." />
 </picture>
 </a>
 
 <a href="https://github.com/zaidmoen/MergeWitness">
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 700px)" srcset="./assets/signal/merge-mobile-still.svg" />
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/signal/merge-still.svg" />
-  <source media="(max-width: 700px)" srcset="./assets/signal/merge-mobile.svg" />
-  <img src="./assets/signal/merge.svg" width="100%" alt="MergeWitness — Find paths changed on both Git branches. Rust CLI with JSON output." />
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 700px)" srcset="./assets/kyoka/merge-mobile-still.svg" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/kyoka/merge-still.svg" />
+  <source media="(max-width: 700px)" srcset="./assets/kyoka/merge-mobile.svg" />
+  <img src="./assets/kyoka/merge.svg" width="100%" alt="MergeWitness — Find paths changed on both Git branches. Rust CLI with JSON output." />
 </picture>
 </a>
 
 <a href="https://github.com/zaidmoen/telecomguard-ai">
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 700px)" srcset="./assets/signal/telecom-mobile-still.svg" />
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/signal/telecom-still.svg" />
-  <source media="(max-width: 700px)" srcset="./assets/signal/telecom-mobile.svg" />
-  <img src="./assets/signal/telecom.svg" width="100%" alt="TelecomGuard AI — Prepare customer churn data for classifier comparison. Django REST Framework and scikit-learn." />
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 700px)" srcset="./assets/kyoka/telecom-mobile-still.svg" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/kyoka/telecom-still.svg" />
+  <source media="(max-width: 700px)" srcset="./assets/kyoka/telecom-mobile.svg" />
+  <img src="./assets/kyoka/telecom.svg" width="100%" alt="TelecomGuard AI — Prepare customer churn data for classifier comparison. Django REST Framework and scikit-learn." />
 </picture>
 </a>
 
