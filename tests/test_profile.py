@@ -52,13 +52,13 @@ class ProfileTests(unittest.TestCase):
                 self.assertEqual(values[-1], 0)
                 self.assertEqual(values, sorted(values, reverse=True))
 
-    def test_cinematic_projects(self):
+    def test_silver_projects(self):
         for key in ("flowguard", "release", "merge", "telecom"):
             for suffix in ("", "-mobile"):
-                path = f"assets/cinematic/{key}{suffix}.svg"
+                path = f"assets/silver/{key}{suffix}.svg"
                 self.assertIn(f'"./{path}"', README)
                 svg = (ROOT / path).read_text()
                 self.assertIn("data:image/jpeg;base64,/9j/", svg)
                 self.assertNotRegex(svg, r"<script|<foreignObject|@import")
         for suffix in ("", "-mobile"):
-            self.assertIn(f'"./assets/cinematic/hero{suffix}.jpg"', README)
+            self.assertIn(f'"./assets/silver/hero{suffix}.jpg"', README)
