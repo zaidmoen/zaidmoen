@@ -60,6 +60,6 @@ My experience includes software engineering training at **Harri**, team leadersh
 ## GitHub statistics
 
 <picture>
-  <source media="(max-width: 640px)" srcset="./assets/metrics-mobile.svg" />
-  <img src="./assets/metrics.svg" width="100%" alt="December 20, 2026 · 225 stars received, 1,794 commits, 134 pull requests, 104 merged, 60 repositories." />
+  <source media="(max-width: 640px)" srcset="./assets/kyoka-v2-mobile.svg" />
+  <img src="./assets/kyoka-v2.svg" width="100%" alt="December 20, 2026 · 225 stars received, 1,794 commits, 134 pull requests, 104 merged, 60 repositories." />
 </picture>
