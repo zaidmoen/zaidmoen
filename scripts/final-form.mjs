@@ -46,6 +46,13 @@ function scene(i){
  return seq(4,j=>seq(6,k=>`<path d="M${j*88-176} ${k*36-90}${seq(4,l=>'L'+(j*88-88)+' '+(l*52-78)+' M'+(j*88-176)+' '+(k*36-90))}" fill="none" stroke="#bc88ff" opacity=".32"/>`))+seq(5,j=>seq(6,k=>glow(j*88-176,k*36-90,(k+j)%4?10:23)))
 }
 const text=(x,y,size,t,attrs='')=>`<text x="${x}" y="${y}" font-size="${size}" ${attrs}>${t}</text>`
+function updateStars(svg) {
+ const total = 230
+ return svg.replace(/<g class="ticks">.*?<\/g>/, group => {
+  let step = 10
+  return group.replace(/>\d+<\/text>/g, () => '>' + Math.round(total * step-- / 10) + '</text>')
+ }).replace('>225</text>', '>' + total + '</text>').replaceAll('n225', 'n' + total)
+}
 const keys=['flowguard','release','merge','telecom']
 for(const mobile of [false,true]){
  const w=mobile?640:1200,suf=mobile?'-mobile':''
@@ -75,7 +82,7 @@ for(const mobile of [false,true]){
  const labels=svg.match(/<text [^>]*>.*?<\/text>/g).join('').replaceAll('#d1aaff','#c9bcde')
  save(k,frame(mobile?376:260,k,group(mobile?513:956,mobile?102:130,mobile?.44:.92,glow(0,0,206)+'<g class="drift">'+scene(i)+'</g>')+labels+`<path d="M${w-54} 40l18 -18h-16m16 0v16" stroke="#d2c1ef" stroke-width="2" fill="none"/>`))
  })
- let stat=old('stats')
+ let stat=updateStars(old('stats'))
  save('stats',stat.slice(0,stat.indexOf('<g transform')).replace('#0c0914','#07060e')+defs+group(mobile?280:600,mobile?159:165,1,jewel())+stat.slice(stat.indexOf('<text')))
  save('stack',old('stack').replace('#090711','#07060e'))
  save('footer',frame(152,'Beyond the limits of perception.',stars(50,w,152)+group(0,80,.68,shards(12))+group(w,80,.68,shards(12))+text(w/2,89,mobile?31:44,'Beyond the limits of perception.','text-anchor="middle" font-family="Georgia,serif" font-style="italic"')))

@@ -46,7 +46,7 @@ class ProfileTests(unittest.TestCase):
         for suffix in ("", "-mobile"):
             root = ET.parse(ROOT / f"assets/final-form/stats{suffix}.svg")
             groups = root.findall(".//{*}g[@class='ticks']")
-            self.assertEqual([g[0].text for g in groups], ["225", "1,794", "134", "60"])
+            self.assertEqual([g[0].text for g in groups], ["230", "1,794", "134", "60"])
             for group in groups:
                 values = [int(node.text.replace(",", "")) for node in group]
                 self.assertEqual(values[-1], 0)

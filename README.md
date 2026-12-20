@@ -54,7 +54,7 @@ I trained in software engineering at **Harri**, lead **Apex Intelligence**, and 
   <source media="(prefers-reduced-motion: reduce) and (max-width: 700px)" srcset="./assets/final-form/stats-mobile-still.svg" />
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/final-form/stats-still.svg" />
   <source media="(max-width: 700px)" srcset="./assets/final-form/stats-mobile.svg" />
-  <img src="./assets/final-form/stats.svg" width="100%" alt="December 20, 2026 · 225 stars received, 1,794 commits, 134 pull requests, 104 merged, 60 repositories." />
+  <img src="./assets/final-form/stats.svg" width="100%" alt="December 20, 2026 · 230 stars received (including private repositories and forks), 1,794 commits, 134 pull requests, 104 merged, 60 repositories." />
 </picture>
 
 <picture>
