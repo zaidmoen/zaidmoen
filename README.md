@@ -57,30 +57,9 @@ My experience includes software engineering training at **Harri**, team leadersh
 - **Interfaces and ML** · TypeScript, React, scikit-learn
 - **Systems and tools** · C++, Rust, Git
 
-## Activity
-
-<a href="https://github.com/zaidmoen?tab=overview">
-<picture>
-  <source media="(max-width: 640px)" srcset="./assets/stats/github-calendar-mobile.svg" />
-  <img src="./assets/stats/github-calendar.svg" width="100%" alt="Rolling 365-day public commit calendar, active days, longest streak and busiest day." />
-</picture>
-</a>
-
-<sub>Commits I authored on default branches of my own public, non-fork repositories. [How these metrics work](./docs/profile-maintenance.md#statistics)</sub>
-
-<details>
-<summary>Public repository stats, monthly activity and languages</summary>
-
-<a href="https://github.com/zaidmoen?tab=repositories">
-<picture>
-  <source media="(max-width: 640px)" srcset="./assets/stats/github-overview-mobile.svg" />
-  <img src="./assets/stats/github-overview.svg" width="100%" alt="Public commits, commits in owned repositories over 12 months, original repositories, stars, followers and last successful refresh." />
-</picture>
-</a>
+## GitHub statistics
 
 <picture>
-  <source media="(max-width: 640px)" srcset="./assets/stats/github-details-mobile.svg" />
-  <img src="./assets/stats/github-details.svg" width="100%" alt="Monthly authored commits with the current partial month highlighted, and primary language distribution by original public repository count." />
+  <source media="(max-width: 640px)" srcset="./assets/metrics-mobile.svg" />
+  <img src="./assets/metrics.svg" width="100%" alt="December 20, 2026 · 225 stars received, 1,794 commits, 134 pull requests, 104 merged, 60 repositories." />
 </picture>
-
-</details>
