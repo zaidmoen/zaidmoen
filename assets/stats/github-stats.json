@@ -1,12 +1,12 @@
 {
   "user": "zaidmoen",
-  "updated_at": "2026-12-20T10:56:43Z",
+  "updated_at": "2026-12-21T13:16:40Z",
   "scope": "Public data only; repository metrics exclude forks.",
   "original_repositories": 50,
-  "stars": 56,
-  "followers": 27,
-  "public_commits": 1283,
-  "commits_last_12_months": 1161,
+  "stars": 205,
+  "followers": 28,
+  "public_commits": 1329,
+  "commits_last_12_months": 1207,
   "languages": [
     {
       "name": "Python",
@@ -105,7 +105,7 @@
     },
     {
       "month": "2026-12",
-      "count": 238
+      "count": 284
     }
   ],
   "sources": [
@@ -115,10 +115,6 @@
     "https://api.github.com/repos/zaidmoen/{repo}/commits"
   ],
   "daily_commits": [
-    {
-      "date": "2025-12-21",
-      "count": 0
-    },
     {
       "date": "2025-12-22",
       "count": 0
@@ -1541,38 +1537,42 @@
     },
     {
       "date": "2026-12-12",
-      "count": 0
+      "count": 6
     },
     {
       "date": "2026-12-13",
-      "count": 34
+      "count": 39
     },
     {
       "date": "2026-12-14",
-      "count": 0
+      "count": 2
     },
     {
       "date": "2026-12-15",
-      "count": 24
+      "count": 26
     },
     {
       "date": "2026-12-16",
-      "count": 0
+      "count": 2
     },
     {
       "date": "2026-12-17",
-      "count": 38
+      "count": 40
     },
     {
       "date": "2026-12-18",
-      "count": 0
+      "count": 2
     },
     {
       "date": "2026-12-19",
-      "count": 32
+      "count": 34
     },
     {
       "date": "2026-12-20",
+      "count": 23
+    },
+    {
+      "date": "2026-12-21",
       "count": 0
     }
   ],
@@ -1582,12 +1582,12 @@
       "count": 141
     },
     {
-      "name": "NAI-membership-system",
-      "count": 116
+      "name": "zaidmoen",
+      "count": 122
     },
     {
-      "name": "zaidmoen",
-      "count": 105
+      "name": "NAI-membership-system",
+      "count": 116
     },
     {
       "name": "telecomguard-ai",
@@ -1614,6 +1614,10 @@
       "count": 54
     },
     {
+      "name": "qverse",
+      "count": 42
+    },
+    {
       "name": "Adaptive-Defense-Intelligence-System",
       "count": 35
     },
@@ -1630,10 +1634,6 @@
       "count": 27
     },
     {
-      "name": "qverse",
-      "count": 27
-    },
-    {
       "name": "frozen-support-system",
       "count": 25
     },
@@ -1644,6 +1644,10 @@
     {
       "name": "nyc-taxi-data-pipeline",
       "count": 21
+    },
+    {
+      "name": "MergeWitness",
+      "count": 20
     },
     {
       "name": "nai-mindclash",
@@ -1696,10 +1700,6 @@
     {
       "name": "Django-API-Authentication",
       "count": 7
-    },
-    {
-      "name": "MergeWitness",
-      "count": 6
     },
     {
       "name": "Django-taskflow-api",
