@@ -9,11 +9,9 @@ Software engineering student at **An-Najah National University**, Palestine. I b
 
 [LinkedIn](https://www.linkedin.com/in/zaid-mayyalleh-307499376/) · [Email](mailto:zmayyalleh@gmail.com) · [Repositories](https://github.com/zaidmoen?tab=repositories)
 
-## 01 / Hōgyoku Core
+<img src="./assets/transcendence/core.svg" width="100%" alt="Hōgyoku — Intelligence, precision, evolution" />
 
-<img src="./assets/transcendence/core.svg" width="100%" alt="Animated Hogyoku energy core" />
-
-## 02 / Engineering metrics
+## Engineering metrics
 
 <picture>
   <source media="(prefers-reduced-motion: reduce) and (max-width: 700px)" srcset="./assets/final-form/stats-mobile-still.svg" />
@@ -24,7 +22,7 @@ Software engineering student at **An-Najah National University**, Palestine. I b
 
 <sub>Historical snapshot · [Hourly public metrics workflow](https://github.com/zaidmoen/zaidmoen/actions/workflows/transcendence-stats.yml)</sub>
 
-## 03 / Engineering Arsenal
+## Engineering arsenal
 
 [![GraphBench — database engineering](./assets/transcendence/arsenal-graphbench.svg)](https://github.com/zaidmoen/graphbench)
 
@@ -36,13 +34,13 @@ Software engineering student at **An-Najah National University**, Palestine. I b
 
 [Explore all repositories](https://github.com/zaidmoen?tab=repositories)
 
-## 04 / Experience & leadership
+## Experience & leadership
 
 - **Harri** — Software engineering experience
 - **Apex Intelligence** — Team lead
 - **NAI AI Association** — Technical lead
 
-## 05 / Engineering domains
+## Engineering domains
 
 Backend systems · Databases · Algorithms · Applied AI · Developer tooling
 
