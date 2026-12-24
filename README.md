@@ -11,7 +11,11 @@ Software engineering student at **An-Najah National University**, Palestine. I b
 
 [LinkedIn](https://www.linkedin.com/in/zaid-mayyalleh-307499376/) · [Email](mailto:zmayyalleh@gmail.com) · [Repositories](https://github.com/zaidmoen?tab=repositories)
 
-## 01 / Engineering metrics
+## 01 / Hōgyoku Core
+
+<img src="./assets/transcendence/core.svg" width="100%" alt="Animated Hogyoku energy core" />
+
+## 02 / Engineering metrics
 
 <picture>
   <source media="(prefers-reduced-motion: reduce) and (max-width: 700px)" srcset="./assets/final-form/stats-mobile-still.svg" />
@@ -22,7 +26,9 @@ Software engineering student at **An-Najah National University**, Palestine. I b
 
 <sub>Historical snapshot · [Hourly public metrics workflow](https://github.com/zaidmoen/zaidmoen/actions/workflows/transcendence-stats.yml)</sub>
 
-## 02 / Selected engineering projects
+## 03 / Engineering Arsenal
+
+[![GraphBench — reproducible performance benchmarks](./assets/transcendence/graphbench.svg)](https://github.com/zaidmoen/graphbench)
 
 | Project | Engineering focus |
 | --- | --- |
@@ -32,13 +38,13 @@ Software engineering student at **An-Najah National University**, Palestine. I b
 | [TelecomGuard AI](https://github.com/zaidmoen/telecomguard-ai) | Comparative machine learning and churn prediction |
 | [Library Release Orchestrator](https://github.com/zaidmoen/library-release-orchestrator) | Dependency-aware release tooling |
 
-## 03 / Experience & leadership
+## 04 / Experience & leadership
 
 - **Harri** — Software engineering experience
 - **Apex Intelligence** — Team lead
 - **NAI AI Association** — Technical lead
 
-## 04 / Engineering domains
+## 05 / Engineering domains
 
 Backend systems · Databases · Algorithms · Applied AI · Developer tooling
 
