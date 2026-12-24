@@ -35,7 +35,7 @@ class ProfileTests(unittest.TestCase):
             self.assertRegex(img, r'alt="[^"]+"')
 
     def test_responsive_pairs(self):
-        for base, ext in [("suigetsu/cover", "webp"), ("transcendence/stats", "svg"),
+        for base, ext in [("suigetsu/cover", "webp"), ("suigetsu/account", "svg"),
                           ("suigetsu/offline", "svg"), ("suigetsu/merge", "svg"),
                           ("suigetsu/telecom", "svg")]:
             group = next(block for block in re.findall(r"<picture>.*?</picture>", README, re.S)
@@ -67,6 +67,17 @@ class ProfileTests(unittest.TestCase):
                 desktop = numbers
             else:
                 self.assertEqual(numbers, desktop)
+
+    def test_account_totals_match_readme(self):
+        counts = re.search(r'([\d,]+) unique commits, ([\d,]+) pull requests, '
+                           r'([\d,]+) merged PRs and ([\d,]+) stars received', README)
+        self.assertIsNotNone(counts)
+        values = [int(n.replace(",", "")) for n in counts.groups()]
+        self.assertLessEqual(values[2], values[1])
+        for suffix in ("", "-mobile"):
+            path = ROOT / f"assets/suigetsu/account{suffix}.svg"
+            self.assertEqual(path.read_text(encoding="utf-8"),
+                             metrics.render(values, bool(suffix), account=True))
 
     def test_zero_and_large_counts(self):
         for mobile in (False, True):

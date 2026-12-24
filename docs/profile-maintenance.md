@@ -1,8 +1,24 @@
-# Public profile metrics
+# Profile metrics
 
 [Back to the profile](../README.md) · [Artwork and layout](visual-identity.md)
 
-The four numbers come from public GitHub data. GitHub search can lag behind recent activity. Counts that include private work or stars on forks use a different scope.
+## Account snapshot · 25 December 2026
+
+The featured figures are a dated snapshot of the account. Only aggregate totals appear here.
+
+| Metric | Total | Scope |
+| --- | ---: | --- |
+| Repositories | 62 | Owned repositories visible to the account, including private repositories and forks. |
+| Commits | 1,874 | 1,764 distinct authored commits reachable across branches of owned repositories, plus 110 additional authored commits indexed by GitHub in other owners’ repositories. Each commit SHA counts once. |
+| Pull requests | 137 | Authored pull requests across accessible repositories, including private work. |
+| Merged PRs | 107 | Merged subset of the 137 authored pull requests. |
+| Stars received | 230 | Sum of stargazers on the 62 owned repositories. |
+
+GitHub search can lag behind recent activity. Deleted branches and unindexed work outside owned repositories may be missing. The snapshot is independent of scheduled public refreshes. To replace it, verify the aggregate counts again, update the date and totals here and in the README, and render both `assets/suigetsu/account` SVGs using `render(values, mobile, account=True)` from [the renderer](../scripts/transcendence_stats.py).
+
+## Scheduled public metrics
+
+The [public strip](../assets/transcendence/stats.svg) uses the narrower scope below.
 
 | Metric | What it counts |
 | --- | --- |

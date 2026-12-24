@@ -26,11 +26,12 @@ def collect(snapshot):
     return (snapshot["public_commits"], opened, merged, snapshot["stars"])
 
 
-def render(values, mobile=False):
+def render(values, mobile=False, *, account=False):
     columns = 2 if mobile else 4
     w, h = (520, 280) if mobile else (1040, 146)
     labels = ("Commits", "Pull requests", "Merged PRs", "Stars received")
-    title = "Public GitHub metrics · " + " · ".join(
+    scope = "GitHub account snapshot" if account else "Public GitHub metrics"
+    title = scope + " · " + " · ".join(
         f"{n:,} {label}" for n, label in zip(values, labels)
     )
     parts = [f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-labelledby="title">

@@ -12,11 +12,11 @@
 I'm **Zaid Mayyalleh**, a third-year student at **An-Najah National University** in Nablus, Palestine. I build backend systems and developer tools. One problem I keep coming back to is how to make retries safe when a connection drops.
 
 <picture>
-  <source media="(max-width: 740px)" srcset="./assets/transcendence/stats-mobile.svg">
-  <img src="./assets/transcendence/stats.svg" width="100%" alt="Public GitHub activity — authored commits, pull requests, merged pull requests and stars received on original repositories">
+  <source media="(max-width: 740px)" srcset="./assets/suigetsu/account-mobile.svg">
+  <img src="./assets/suigetsu/account.svg" width="100%" alt="GitHub snapshot, 25 Dec 2026 — 1,874 unique commits, 137 pull requests, 107 merged PRs and 230 stars received">
 </picture>
 
-<sub>Public GitHub activity · <a href="./docs/profile-maintenance.md">How these numbers are counted</a></sub>
+<sub><strong>62 repositories</strong> · 25 Dec 2026 · <a href="./docs/profile-maintenance.md">Counting method</a> · <a href="./assets/transcendence/stats.svg">Public stats ↗</a></sub>
 
 ## Selected work
 
