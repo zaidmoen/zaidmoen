@@ -1,52 +1,61 @@
 <picture>
-  <source media="(max-width: 700px)" srcset="./assets/silver/hero-mobile.jpg" />
-  <img src="./assets/silver/hero.jpg" width="100%" alt="Zaid Mayyalleh · Backend engineering and applied AI · Palestine. Python, TypeScript, SQL and C++ for APIs, ML models, data pipelines and developer tools." />
+  <source media="(max-width: 740px)" srcset="./assets/suigetsu/cover-mobile.webp">
+  <img src="./assets/suigetsu/cover.webp" width="100%" alt="Zaid Mayyalleh — Software Engineer · Backend systems and applied AI">
 </picture>
 
-<img src="./assets/transcendence/sharingan.svg" width="100%" alt="Transcendence — Beyond perception" />
+<p align="center">
+  <a href="https://www.linkedin.com/in/zaid-mayyalleh-307499376/">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="mailto:zmayyalleh@gmail.com">Email</a> &nbsp; · &nbsp;
+  <a href="https://github.com/zaidmoen?tab=repositories">Repositories</a>
+</p>
 
-Backend engineering · Intelligent systems · Applied research
-
-Software engineering student at **An-Najah National University**, Palestine. I build backend services, developer tools and experimental algorithms with an emphasis on measurable results.
-
-[LinkedIn](https://www.linkedin.com/in/zaid-mayyalleh-307499376/) · [Email](mailto:zmayyalleh@gmail.com) · [Repositories](https://github.com/zaidmoen?tab=repositories)
-
-## 01 / Engineering metrics
+I'm **Zaid Mayyalleh**, a third-year student at **An-Najah National University** in Nablus, Palestine. I build backend systems and developer tools. One problem I keep coming back to is how to make retries safe when a connection drops.
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 700px)" srcset="./assets/final-form/stats-mobile-still.svg" />
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/final-form/stats-still.svg" />
-  <source media="(max-width: 700px)" srcset="./assets/final-form/stats-mobile.svg" />
-  <img src="./assets/final-form/stats.svg" width="100%" alt="December 20, 2026 · Estimated rank A− · 230 stars received (including private repositories and forks), 1,794 commits, 134 pull requests, 104 merged, 60 repositories." />
+  <source media="(max-width: 740px)" srcset="./assets/transcendence/stats-mobile.svg">
+  <img src="./assets/transcendence/stats.svg" width="100%" alt="Public GitHub activity — authored commits, pull requests, merged pull requests and stars received on original repositories">
 </picture>
 
-<sub>Historical snapshot · [Hourly public metrics workflow](https://github.com/zaidmoen/zaidmoen/actions/workflows/transcendence-stats.yml)</sub>
+<sub>Public GitHub activity · <a href="./docs/profile-maintenance.md">How these numbers are counted</a></sub>
 
-## 02 / Selected engineering projects
+## Selected work
 
-| Project | Engineering focus |
-| --- | --- |
-| [GraphBench](https://github.com/zaidmoen/graphbench) | Reproducible graph database benchmarking |
-| [MergeWitness](https://github.com/zaidmoen/MergeWitness) | Git branch overlap analysis · Rust |
-| [APEX FlowGuard](https://github.com/zaidmoen/apex-flowguard) | Water network anomaly detection |
-| [TelecomGuard AI](https://github.com/zaidmoen/telecomguard-ai) | Comparative machine learning and churn prediction |
-| [Library Release Orchestrator](https://github.com/zaidmoen/library-release-orchestrator) | Dependency-aware release tooling |
+<p>
+<a href="https://github.com/zaidmoen/offline-punch-engine">
+  <picture>
+    <source media="(max-width: 740px)" srcset="./assets/suigetsu/offline-mobile.svg">
+    <img src="./assets/suigetsu/offline.svg" width="100%" alt="Offline Punch Engine — What if the server saves a clock-in but the reply gets lost? I tested how a device can retry without logging it twice. Kotlin, Swift, SQLite, DynamoDB.">
+  </picture>
+</a>
+</p>
 
-## 03 / Experience & leadership
+<sub>[Sync architecture](https://github.com/zaidmoen/offline-punch-engine/blob/main/docs/architecture.md) · [Local test results](https://github.com/zaidmoen/offline-punch-engine/blob/main/docs/testing-report.md)</sub>
 
-- **Harri** — Software engineering experience
-- **Apex Intelligence** — Team lead
-- **NAI AI Association** — Technical lead
+<p>
+<a href="https://github.com/zaidmoen/MergeWitness">
+  <picture>
+    <source media="(max-width: 740px)" srcset="./assets/suigetsu/merge-mobile.svg">
+    <img src="./assets/suigetsu/merge.svg" width="100%" alt="MergeWitness — Two branches can change the same files and still merge cleanly. This CLI shows reviewers where to look first. Rust, Git, JSON.">
+  </picture>
+</a>
+</p>
 
-## 04 / Engineering domains
+<p>
+<a href="https://github.com/zaidmoen/telecomguard-ai">
+  <picture>
+    <source media="(max-width: 740px)" srcset="./assets/suigetsu/telecom-mobile.svg">
+    <img src="./assets/suigetsu/telecom.svg" width="100%" alt="TelecomGuard AI — We compared five classifiers on 7,043 customer records and tuned churn thresholds using out-of-fold predictions. Python, scikit-learn, Django, React.">
+  </picture>
+</a>
+</p>
 
-Backend systems · Databases · Algorithms · Applied AI · Developer tooling
+## More projects
 
-Python · TypeScript · SQL · Rust · C++
+- **[APEX FlowGuard](https://github.com/zaidmoen/apex-flowguard)** detects possible leaks from simulated pressure changes in water networks.
+- **[Library Release Orchestrator](https://github.com/zaidmoen/library-release-orchestrator)** checks whether a shared library change can ship ahead of earlier commits.
 
-<picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 700px)" srcset="./assets/final-form/footer-mobile-still.svg" />
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/final-form/footer-still.svg" />
-  <source media="(max-width: 700px)" srcset="./assets/final-form/footer-mobile.svg" />
-  <img src="./assets/final-form/footer.svg" width="100%" alt="Beyond the limits of perception." />
-</picture>
+## Experience
+
+I've worked on backend engineering at **Harri**. I lead **Apex Intelligence** and serve as technical lead at the **NAI AI Association**.
+
+<img src="./assets/suigetsu/nablus.webp" width="100%" alt="A manga illustration of Aizen overlooking a moonlit valley inspired by Nablus, Palestine">
