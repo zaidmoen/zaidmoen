@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 146" width="1040" height="146" role="img" aria-labelledby="title">
+<title id="title">GitHub account snapshot · 1,874 Commits · 137 Pull requests · 107 Merged PRs · 230 Stars received</title>
+<defs>
+  <linearGradient id="edge"><stop stop-color="#21132f"/><stop offset=".5" stop-color="#c16aff"/><stop offset="1" stop-color="#21132f"/></linearGradient>
+  <radialGradient id="ink" cy="1" r=".85"><stop stop-color="#241036"/><stop offset="1" stop-color="#08060b"/></radialGradient>
+</defs>
+<rect width="100%" height="100%" fill="url(#ink)"/>
+<path d="M0 1H1040M0 145H1040" stroke="url(#edge)" stroke-width="2"/>
+<g transform="translate(0 3)">
+  
+  <path d="M2 12h5m10 0h5 M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0" transform="translate(32 42) scale(1.24)" fill="none" stroke="#d798ff" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="80" y="74" fill="#fff8ef" font-family="Georgia, 'Times New Roman', serif" font-size="55">1,874</text>
+  <text x="80" y="104" fill="#e0d5eb" font-family="Arial, sans-serif" font-size="21">Commits</text>
+</g>
+<g transform="translate(260 3)">
+  <path d="M0 30V110" stroke="#583a6d"/>
+  <path d="M5 7v10 M19 17V9q0-4-4-4h-4m3-3-3 3 3 3 M7.5 5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 1 1 5 0 M7.5 19a2.5 2.5 0 1 1-5 0 2.5 2.5 0 1 1 5 0 M21.5 19a2.5 2.5 0 1 1-5 0 2.5 2.5 0 1 1 5 0" transform="translate(32 42) scale(1.24)" fill="none" stroke="#d798ff" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="80" y="74" fill="#fff8ef" font-family="Georgia, 'Times New Roman', serif" font-size="55">137</text>
+  <text x="80" y="104" fill="#e0d5eb" font-family="Arial, sans-serif" font-size="21">Pull requests</text>
+</g>
+<g transform="translate(520 3)">
+  <path d="M0 30V110" stroke="#583a6d"/>
+  <path d="M5 7v10 M5 7q2 6 11 6 M7.5 5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 1 1 5 0 M7.5 19a2.5 2.5 0 1 1-5 0 2.5 2.5 0 1 1 5 0 M21.5 13a2.5 2.5 0 1 1-5 0 2.5 2.5 0 1 1 5 0" transform="translate(32 42) scale(1.24)" fill="none" stroke="#d798ff" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="80" y="74" fill="#fff8ef" font-family="Georgia, 'Times New Roman', serif" font-size="55">107</text>
+  <text x="80" y="104" fill="#e0d5eb" font-family="Arial, sans-serif" font-size="21">Merged PRs</text>
+</g>
+<g transform="translate(780 3)">
+  <path d="M0 30V110" stroke="#583a6d"/>
+  <path d="M12 2l3 6.4 7 1-5 5 1.2 7L12 18l-6.2 3.4L7 14.4l-5-5 7-1Z" transform="translate(32 42) scale(1.24)" fill="none" stroke="#d798ff" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="80" y="74" fill="#fff8ef" font-family="Georgia, 'Times New Roman', serif" font-size="55">230</text>
+  <text x="80" y="104" fill="#e0d5eb" font-family="Arial, sans-serif" font-size="21">Stars received</text>
+</g>
+</svg>

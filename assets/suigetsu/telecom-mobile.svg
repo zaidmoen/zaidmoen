@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="560" height="315" viewBox="0 0 560 315" role="img" aria-labelledby="title desc">
+<title id="title">TelecomGuard AI</title>
+<desc id="desc">We compared five classifiers on 7,043 customer records and tuned churn thresholds using out-of-fold predictions. Python   /   scikit-learn   /   Django   /   React</desc>
+<defs>
+  <linearGradient id="violet"><stop stop-color="#8941f6"/><stop offset=".45" stop-color="#fff4e9"/><stop offset="1" stop-color="#af63ff"/></linearGradient>
+  <linearGradient id="plane" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#170924"/><stop offset=".6" stop-color="#6123ab"/><stop offset="1" stop-color="#d293ff"/></linearGradient>
+  <radialGradient id="ink" cx="81%" cy="46%" r="53%"><stop stop-color="#2b104c"/><stop offset=".7" stop-color="#100a18"/><stop offset="1" stop-color="#09070c"/></radialGradient>
+  <pattern id="dots" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#bd7eff" opacity=".18"/></pattern>
+</defs>
+<rect width="100%" height="100%" fill="url(#ink)"/>
+
+<g transform="translate(409 4) scale(.385)">
+  <path d="M10 105H350M180 4V206" stroke="#724198" stroke-dasharray="3 6"/>
+  <g stroke="url(#violet)" stroke-width="2" fill="none">
+    <path d="M40 105C112 105 109 25 180 25S245 105 320 105M40 105C112 105 109 65 180 65S245 105 320 105M40 105H320M40 105C112 105 109 145 180 145S245 105 320 105M40 105C112 105 109 185 180 185S245 105 320 105"/>
+  </g>
+  <g fill="url(#plane)" stroke="#edccff" stroke-width="1.6">
+    <path d="M160 25l20-13 20 13-20 13Z"/><circle cx="180" cy="25" r="3" fill="#fff9ea"/>
+    <path d="M160 65l20-13 20 13-20 13Z"/><circle cx="180" cy="65" r="3" fill="#fff9ea"/>
+    <path d="M160 105l20-13 20 13-20 13Z"/><circle cx="180" cy="105" r="3" fill="#fff9ea"/>
+    <path d="M160 145l20-13 20 13-20 13Z"/><circle cx="180" cy="145" r="3" fill="#fff9ea"/>
+    <path d="M160 185l20-13 20 13-20 13Z"/><circle cx="180" cy="185" r="3" fill="#fff9ea"/>
+    <circle cx="40" cy="105" r="16"/><circle cx="320" cy="105" r="16"/>
+  </g>
+  <g fill="none" stroke="#f8efff" stroke-width="2"><path d="M33 100H47M33 105H47M33 110H47M312 105l5 5 10-11"/><circle cx="320" cy="105" r="25" stroke-dasharray="2 5"/></g>
+</g>
+<g font-family="Arial, sans-serif">
+  <text x="25" y="43" fill="#d69bff" font-size="17" font-weight="bold" letter-spacing="2.4">03  /  MACHINE LEARNING</text>
+  <text x="24" y="107" font-family="Georgia,'Times New Roman',serif" font-size="41" fill="#fff7ed">TelecomGuard AI</text>
+  <text fill="#e2dce9" font-size="23"><tspan x="25" y="156">We compared five classifiers on 7,043</tspan><tspan x="25" y="188">customer records and tuned churn thresholds</tspan><tspan x="25" y="220">using out-of-fold predictions.</tspan></text>
+  <text x="25" y="281" fill="#d7adf8" font-size="20" xml:space="preserve">Python   /   scikit-learn   /   Django   /   React</text>
+</g>
+<path d="M0 0H560V315H0Z" stroke="#56336b" fill="none" stroke-width="2"/>
+<path d="M0 0H74L0 4Z" fill="#e7bbff"/>
+<path d="M507 282l15-15m-13 0h13v13" fill="none" stroke="#eedbfe" stroke-width="2.3" stroke-linecap="round"/>
+</svg>
