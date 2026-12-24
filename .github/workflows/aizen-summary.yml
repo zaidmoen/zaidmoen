@@ -26,6 +26,23 @@ jobs:
           THEME: tokyonight
           ANIMATION: draw
           DURATION: '2.5'
+      - name: Apply Aizen violet palette
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
+          palette = {
+              '#70a5fd': '#c4a6ff',
+              '#38bdae': '#d5c7ee',
+              '#1a1b27': '#100d19',
+              '#bf91f3': '#8753d6',
+          }
+          for svg in Path('profile-summary-card-output/tokyonight').glob('*.svg'):
+              source = svg.read_text(encoding='utf-8')
+              for old, new in palette.items():
+                  source = re.sub(re.escape(old), new, source, flags=re.I)
+              svg.write_text(source, encoding='utf-8')
+          PY
       - name: Install selected cards
         run: |
           mkdir -p assets/transcendence
