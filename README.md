@@ -1,17 +1,10 @@
 <picture>
   <source media="(max-width: 700px)" srcset="./assets/silver/hero-mobile.jpg" />
-  <img src="./assets/silver/hero.jpg" width="100%" alt="Zaid Mayyalleh · Backend engineering and applied AI · Palestine. Python, TypeScript, SQL and C++ for APIs, ML models, data pipelines and developer tools." />
-</picture>
+  <img src="./assets/silver/hero.jpg" width="100%" alt="Zaid Mayyalleh · <p align="center"><strong>BACKEND ENGINEERING &nbsp; / &nbsp; INTELLIGENT SYSTEMS &nbsp; / &nbsp; APPLIED RESEARCH</strong></p>
 
-Backend engineering · Intelligent systems · Applied research
+<p align="center"><a href="https://www.linkedin.com/in/zaid-mayyalleh-307499376/">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:zmayyalleh@gmail.com">Email</a> &nbsp;·&nbsp; <a href="https://github.com/zaidmoen?tab=repositories">Repositories</a></p>
 
-Software engineering student at **An-Najah National University**, Palestine. I build backend services, developer tools and experimental algorithms with an emphasis on measurable results.
-
-[LinkedIn](https://www.linkedin.com/in/zaid-mayyalleh-307499376/) · [Email](mailto:zmayyalleh@gmail.com) · [Repositories](https://github.com/zaidmoen?tab=repositories)
-
-<img src="./assets/transcendence/core.svg" width="100%" alt="Hōgyoku — Intelligence, precision, evolution" />
-
-## Engineering metrics
+## 01 — Engineering record
 
 <picture>
   <source media="(prefers-reduced-motion: reduce) and (max-width: 700px)" srcset="./assets/final-form/stats-mobile-still.svg" />
@@ -22,7 +15,7 @@ Software engineering student at **An-Najah National University**, Palestine. I b
 
 <sub>Historical snapshot · [Hourly public metrics workflow](https://github.com/zaidmoen/zaidmoen/actions/workflows/transcendence-stats.yml)</sub>
 
-## Engineering arsenal
+## 02 — Selected work
 
 [![GraphBench — database engineering](./assets/transcendence/arsenal-graphbench.svg)](https://github.com/zaidmoen/graphbench)
 
@@ -34,19 +27,19 @@ Software engineering student at **An-Najah National University**, Palestine. I b
 
 [Explore all repositories](https://github.com/zaidmoen?tab=repositories)
 
-## Experience & leadership
+## 03 — Profile
 
-- **Harri** — Software engineering experience
-- **Apex Intelligence** — Team lead
-- **NAI AI Association** — Technical lead
+Software engineering student at **An-Najah National University**, Palestine. My work focuses on backend services, developer infrastructure and experimental algorithms, with an emphasis on reproducible results.
 
-## Engineering domains
+| Experience | Focus |
+| :--- | :--- |
+| **Harri** | Software engineering experience |
+| **Apex Intelligence** | Team leadership |
+| **NAI AI Association** | Technical leadership |
 
-Backend systems · Databases · Algorithms · Applied AI · Developer tooling
+**Engineering toolkit:** Python · TypeScript · SQL · Rust · C++ · Django · FastAPI · PostgreSQL
 
-Python · TypeScript · SQL · Rust · C++
-
-<p align="center"><img src="./assets/transcendence/sharingan.svg" width="35%" alt="Hidden violet sigil" /></p>
+<p align="center"><img src="./assets/transcendence/core.svg" width="100%" alt="Hōgyoku — Intelligence, precision, evolution" /></p>
 
 <picture>
   <source media="(prefers-reduced-motion: reduce) and (max-width: 700px)" srcset="./assets/final-form/footer-mobile-still.svg" />
