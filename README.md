@@ -3,8 +3,6 @@
   <img src="./assets/silver/hero.jpg" width="100%" alt="Zaid Mayyalleh · Backend engineering and applied AI · Palestine. Python, TypeScript, SQL and C++ for APIs, ML models, data pipelines and developer tools." />
 </picture>
 
-<img src="./assets/transcendence/sharingan.svg" width="100%" alt="Transcendence — Beyond perception" />
-
 Backend engineering · Intelligent systems · Applied research
 
 Software engineering student at **An-Najah National University**, Palestine. I build backend services, developer tools and experimental algorithms with an emphasis on measurable results.
@@ -28,15 +26,15 @@ Software engineering student at **An-Najah National University**, Palestine. I b
 
 ## 03 / Engineering Arsenal
 
-[![GraphBench — reproducible performance benchmarks](./assets/transcendence/graphbench.svg)](https://github.com/zaidmoen/graphbench)
+[![GraphBench — database engineering](./assets/transcendence/arsenal-graphbench.svg)](https://github.com/zaidmoen/graphbench)
 
-| Project | Engineering focus |
-| --- | --- |
-| [GraphBench](https://github.com/zaidmoen/graphbench) | Reproducible graph database benchmarking |
-| [MergeWitness](https://github.com/zaidmoen/MergeWitness) | Git branch overlap analysis · Rust |
-| [APEX FlowGuard](https://github.com/zaidmoen/apex-flowguard) | Water network anomaly detection |
-| [TelecomGuard AI](https://github.com/zaidmoen/telecomguard-ai) | Comparative machine learning and churn prediction |
-| [Library Release Orchestrator](https://github.com/zaidmoen/library-release-orchestrator) | Dependency-aware release tooling |
+[![MergeWitness — developer infrastructure](./assets/transcendence/arsenal-merge.svg)](https://github.com/zaidmoen/MergeWitness)
+
+[![APEX FlowGuard — applied intelligence](./assets/transcendence/arsenal-flowguard.svg)](https://github.com/zaidmoen/apex-flowguard)
+
+[![TelecomGuard AI — machine learning](./assets/transcendence/arsenal-telecom.svg)](https://github.com/zaidmoen/telecomguard-ai)
+
+[Explore all repositories](https://github.com/zaidmoen?tab=repositories)
 
 ## 04 / Experience & leadership
 
@@ -49,6 +47,8 @@ Software engineering student at **An-Najah National University**, Palestine. I b
 Backend systems · Databases · Algorithms · Applied AI · Developer tooling
 
 Python · TypeScript · SQL · Rust · C++
+
+<p align="center"><img src="./assets/transcendence/sharingan.svg" width="35%" alt="Hidden violet sigil" /></p>
 
 <picture>
   <source media="(prefers-reduced-motion: reduce) and (max-width: 700px)" srcset="./assets/final-form/footer-mobile-still.svg" />
