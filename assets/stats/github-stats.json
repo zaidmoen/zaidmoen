@@ -1,12 +1,12 @@
 {
   "user": "zaidmoen",
-  "updated_at": "2026-12-27T11:54:53Z",
+  "updated_at": "2026-12-28T14:35:42Z",
   "scope": "Public data only; repository metrics exclude forks.",
   "original_repositories": 51,
   "stars": 229,
   "followers": 29,
-  "public_commits": 1350,
-  "commits_last_12_months": 1228,
+  "public_commits": 1420,
+  "commits_last_12_months": 1298,
   "languages": [
     {
       "name": "Python",
@@ -105,7 +105,7 @@
     },
     {
       "month": "2026-12",
-      "count": 305
+      "count": 375
     }
   ],
   "sources": [
@@ -115,10 +115,6 @@
     "https://api.github.com/repos/zaidmoen/{repo}/commits"
   ],
   "daily_commits": [
-    {
-      "date": "2025-12-28",
-      "count": 0
-    },
     {
       "date": "2025-12-29",
       "count": 0
@@ -1529,7 +1525,7 @@
     },
     {
       "date": "2026-12-16",
-      "count": 2
+      "count": 5
     },
     {
       "date": "2026-12-17",
@@ -1573,13 +1569,21 @@
     },
     {
       "date": "2026-12-27",
-      "count": 2
+      "count": 69
+    },
+    {
+      "date": "2026-12-28",
+      "count": 0
     }
   ],
   "active_repositories": [
     {
       "name": "apex-flowguard",
       "count": 141
+    },
+    {
+      "name": "offline-punch-engine",
+      "count": 133
     },
     {
       "name": "zaidmoen",
@@ -1592,10 +1596,6 @@
     {
       "name": "telecomguard-ai",
       "count": 92
-    },
-    {
-      "name": "offline-punch-engine",
-      "count": 63
     },
     {
       "name": "palestine-now-web",
